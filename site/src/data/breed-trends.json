@@ -1,211 +1,107 @@
 {
   "DOG": {
-    "CAVALIER SPANIEL": [
+    "LABRADOR RETR": [
       {
         "year": 2023,
-        "count": 400,
-        "share": 0.009005,
+        "count": 4564,
+        "share": 0.102744,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 411,
-        "share": 0.009277,
-        "yoy_change": 0.000272
+        "count": 4371,
+        "share": 0.098661,
+        "yoy_change": -0.004083
       },
       {
         "year": 2025,
-        "count": 479,
-        "share": 0.010139,
-        "yoy_change": 0.000862
+        "count": 4525,
+        "share": 0.095785,
+        "yoy_change": -0.002876
       },
       {
         "year": 2026,
-        "count": 430,
-        "share": 0.009207,
-        "yoy_change": -0.000932
+        "count": 4197,
+        "share": 0.089866,
+        "yoy_change": -0.005919
       }
     ],
-    "PUG": [
+    "BORDER COLLIE": [
       {
         "year": 2023,
-        "count": 475,
-        "share": 0.010693,
+        "count": 924,
+        "share": 0.020801,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 457,
-        "share": 0.010315,
-        "yoy_change": -0.000378
+        "count": 927,
+        "share": 0.020924,
+        "yoy_change": 0.000123
       },
       {
         "year": 2025,
-        "count": 438,
-        "share": 0.009272,
-        "yoy_change": -0.001043
+        "count": 966,
+        "share": 0.020448,
+        "yoy_change": -0.000476
       },
       {
         "year": 2026,
-        "count": 430,
-        "share": 0.009207,
-        "yoy_change": -6.5e-05
+        "count": 944,
+        "share": 0.020213,
+        "yoy_change": -0.000235
       }
     ],
-    "SCHNAUZER MIN": [
+    "CHIHUAHUA SH": [
       {
         "year": 2023,
-        "count": 547,
-        "share": 0.012314,
+        "count": 1361,
+        "share": 0.030639,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 547,
-        "share": 0.012347,
-        "yoy_change": 3.3e-05
+        "count": 1368,
+        "share": 0.030878,
+        "yoy_change": 0.000239
       },
       {
         "year": 2025,
-        "count": 565,
-        "share": 0.01196,
-        "yoy_change": -0.000387
+        "count": 1469,
+        "share": 0.031096,
+        "yoy_change": 0.000218
       },
       {
         "year": 2026,
-        "count": 537,
-        "share": 0.011498,
-        "yoy_change": -0.000462
+        "count": 1522,
+        "share": 0.032589,
+        "yoy_change": 0.001493
       }
     ],
-    "SHIH TZU": [
+    "DACHSHUND": [
       {
         "year": 2023,
-        "count": 1945,
-        "share": 0.043786,
+        "count": 329,
+        "share": 0.007406,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 1911,
-        "share": 0.043135,
-        "yoy_change": -0.000651
+        "count": 309,
+        "share": 0.006975,
+        "yoy_change": -0.000431
       },
       {
         "year": 2025,
-        "count": 1901,
-        "share": 0.04024,
-        "yoy_change": -0.002895
+        "count": 331,
+        "share": 0.007007,
+        "yoy_change": 3.2e-05
       },
       {
         "year": 2026,
-        "count": 1827,
-        "share": 0.03912,
-        "yoy_change": -0.00112
-      }
-    ],
-    "BASENJI": [
-      {
-        "year": 2023,
-        "count": 49,
-        "share": 0.001103,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 43,
-        "share": 0.000971,
-        "yoy_change": -0.000132
-      },
-      {
-        "year": 2025,
-        "count": 47,
-        "share": 0.000995,
-        "yoy_change": 2.4e-05
-      },
-      {
-        "year": 2026,
-        "count": 43,
-        "share": 0.000921,
-        "yoy_change": -7.4e-05
-      }
-    ],
-    "POODLE MIN": [
-      {
-        "year": 2023,
-        "count": 1772,
-        "share": 0.039891,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1715,
-        "share": 0.038711,
-        "yoy_change": -0.00118
-      },
-      {
-        "year": 2025,
-        "count": 1743,
-        "share": 0.036896,
-        "yoy_change": -0.001815
-      },
-      {
-        "year": 2026,
-        "count": 1656,
-        "share": 0.035458,
-        "yoy_change": -0.001438
-      }
-    ],
-    "JACK RUSSELL TE": [
-      {
-        "year": 2023,
-        "count": 756,
-        "share": 0.017019,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 691,
-        "share": 0.015597,
-        "yoy_change": -0.001422
-      },
-      {
-        "year": 2025,
-        "count": 683,
-        "share": 0.014458,
-        "yoy_change": -0.001139
-      },
-      {
-        "year": 2026,
-        "count": 651,
-        "share": 0.013939,
-        "yoy_change": -0.000519
-      }
-    ],
-    "COCKER SPANIEL": [
-      {
-        "year": 2023,
-        "count": 1618,
-        "share": 0.036424,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1654,
-        "share": 0.037334,
-        "yoy_change": 0.00091
-      },
-      {
-        "year": 2025,
-        "count": 1809,
-        "share": 0.038293,
-        "yoy_change": 0.000959
-      },
-      {
-        "year": 2026,
-        "count": 1611,
-        "share": 0.034495,
-        "yoy_change": -0.003798
+        "count": 296,
+        "share": 0.006338,
+        "yoy_change": -0.000669
       }
     ],
     "YORKSHIRE TERR": [
@@ -234,6 +130,188 @@
         "yoy_change": -0.001126
       }
     ],
+    "SHIH TZU": [
+      {
+        "year": 2023,
+        "count": 1945,
+        "share": 0.043786,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1911,
+        "share": 0.043135,
+        "yoy_change": -0.000651
+      },
+      {
+        "year": 2025,
+        "count": 1901,
+        "share": 0.04024,
+        "yoy_change": -0.002895
+      },
+      {
+        "year": 2026,
+        "count": 1827,
+        "share": 0.03912,
+        "yoy_change": -0.00112
+      }
+    ],
+    "POODLE MIN": [
+      {
+        "year": 2023,
+        "count": 1772,
+        "share": 0.039891,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1715,
+        "share": 0.038711,
+        "yoy_change": -0.00118
+      },
+      {
+        "year": 2025,
+        "count": 1743,
+        "share": 0.036896,
+        "yoy_change": -0.001815
+      },
+      {
+        "year": 2026,
+        "count": 1656,
+        "share": 0.035458,
+        "yoy_change": -0.001438
+      }
+    ],
+    "POMERANIAN": [
+      {
+        "year": 2023,
+        "count": 685,
+        "share": 0.015421,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 672,
+        "share": 0.015168,
+        "yoy_change": -0.000253
+      },
+      {
+        "year": 2025,
+        "count": 733,
+        "share": 0.015516,
+        "yoy_change": 0.000348
+      },
+      {
+        "year": 2026,
+        "count": 743,
+        "share": 0.015909,
+        "yoy_change": 0.000393
+      }
+    ],
+    "JACK RUSSELL TE": [
+      {
+        "year": 2023,
+        "count": 756,
+        "share": 0.017019,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 691,
+        "share": 0.015597,
+        "yoy_change": -0.001422
+      },
+      {
+        "year": 2025,
+        "count": 683,
+        "share": 0.014458,
+        "yoy_change": -0.001139
+      },
+      {
+        "year": 2026,
+        "count": 651,
+        "share": 0.013939,
+        "yoy_change": -0.000519
+      }
+    ],
+    "CAVALIER SPANIEL": [
+      {
+        "year": 2023,
+        "count": 400,
+        "share": 0.009005,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 411,
+        "share": 0.009277,
+        "yoy_change": 0.000272
+      },
+      {
+        "year": 2025,
+        "count": 479,
+        "share": 0.010139,
+        "yoy_change": 0.000862
+      },
+      {
+        "year": 2026,
+        "count": 430,
+        "share": 0.009207,
+        "yoy_change": -0.000932
+      }
+    ],
+    "COCKER SPANIEL": [
+      {
+        "year": 2023,
+        "count": 1618,
+        "share": 0.036424,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1654,
+        "share": 0.037334,
+        "yoy_change": 0.00091
+      },
+      {
+        "year": 2025,
+        "count": 1809,
+        "share": 0.038293,
+        "yoy_change": 0.000959
+      },
+      {
+        "year": 2026,
+        "count": 1611,
+        "share": 0.034495,
+        "yoy_change": -0.003798
+      }
+    ],
+    "COTON DE TULEAR": [
+      {
+        "year": 2023,
+        "count": 187,
+        "share": 0.00421,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 187,
+        "share": 0.004221,
+        "yoy_change": 1.1e-05
+      },
+      {
+        "year": 2025,
+        "count": 188,
+        "share": 0.00398,
+        "yoy_change": -0.000241
+      },
+      {
+        "year": 2026,
+        "count": 153,
+        "share": 0.003276,
+        "yoy_change": -0.000704
+      }
+    ],
     "BICHON FRISE": [
       {
         "year": 2023,
@@ -260,6 +338,136 @@
         "yoy_change": -0.000194
       }
     ],
+    "AUST SHEPHERD": [
+      {
+        "year": 2023,
+        "count": 1104,
+        "share": 0.024853,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1146,
+        "share": 0.025867,
+        "yoy_change": 0.001014
+      },
+      {
+        "year": 2025,
+        "count": 1264,
+        "share": 0.026756,
+        "yoy_change": 0.000889
+      },
+      {
+        "year": 2026,
+        "count": 1203,
+        "share": 0.025759,
+        "yoy_change": -0.000997
+      }
+    ],
+    "BEAGLE": [
+      {
+        "year": 2023,
+        "count": 860,
+        "share": 0.01936,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 782,
+        "share": 0.017651,
+        "yoy_change": -0.001709
+      },
+      {
+        "year": 2025,
+        "count": 778,
+        "share": 0.016469,
+        "yoy_change": -0.001182
+      },
+      {
+        "year": 2026,
+        "count": 766,
+        "share": 0.016402,
+        "yoy_change": -6.7e-05
+      }
+    ],
+    "HAVANESE": [
+      {
+        "year": 2023,
+        "count": 573,
+        "share": 0.012899,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 586,
+        "share": 0.013227,
+        "yoy_change": 0.000328
+      },
+      {
+        "year": 2025,
+        "count": 658,
+        "share": 0.013929,
+        "yoy_change": 0.000702
+      },
+      {
+        "year": 2026,
+        "count": 575,
+        "share": 0.012312,
+        "yoy_change": -0.001617
+      }
+    ],
+    "WEST HIGHLAND": [
+      {
+        "year": 2023,
+        "count": 337,
+        "share": 0.007587,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 304,
+        "share": 0.006862,
+        "yoy_change": -0.000725
+      },
+      {
+        "year": 2025,
+        "count": 328,
+        "share": 0.006943,
+        "yoy_change": 8.1e-05
+      },
+      {
+        "year": 2026,
+        "count": 312,
+        "share": 0.006681,
+        "yoy_change": -0.000262
+      }
+    ],
+    "BRITTANY": [
+      {
+        "year": 2023,
+        "count": 111,
+        "share": 0.002499,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 118,
+        "share": 0.002663,
+        "yoy_change": 0.000164
+      },
+      {
+        "year": 2025,
+        "count": 123,
+        "share": 0.002604,
+        "yoy_change": -5.9e-05
+      },
+      {
+        "year": 2026,
+        "count": 110,
+        "share": 0.002355,
+        "yoy_change": -0.000249
+      }
+    ],
     "MALTESE": [
       {
         "year": 2023,
@@ -284,6 +492,110 @@
         "count": 1291,
         "share": 0.027643,
         "yoy_change": 1.9e-05
+      }
+    ],
+    "AMER ESKIMO": [
+      {
+        "year": 2023,
+        "count": 148,
+        "share": 0.003332,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 141,
+        "share": 0.003183,
+        "yoy_change": -0.000149
+      },
+      {
+        "year": 2025,
+        "count": 135,
+        "share": 0.002858,
+        "yoy_change": -0.000325
+      },
+      {
+        "year": 2026,
+        "count": 130,
+        "share": 0.002784,
+        "yoy_change": -7.4e-05
+      }
+    ],
+    "LHASA APSO": [
+      {
+        "year": 2023,
+        "count": 101,
+        "share": 0.002274,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 89,
+        "share": 0.002009,
+        "yoy_change": -0.000265
+      },
+      {
+        "year": 2025,
+        "count": 77,
+        "share": 0.00163,
+        "yoy_change": -0.000379
+      },
+      {
+        "year": 2026,
+        "count": 71,
+        "share": 0.00152,
+        "yoy_change": -0.00011
+      }
+    ],
+    "BASSET HOUND": [
+      {
+        "year": 2023,
+        "count": 80,
+        "share": 0.001801,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 76,
+        "share": 0.001715,
+        "yoy_change": -8.6e-05
+      },
+      {
+        "year": 2025,
+        "count": 79,
+        "share": 0.001672,
+        "yoy_change": -4.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 71,
+        "share": 0.00152,
+        "yoy_change": -0.000152
+      }
+    ],
+    "POODLE TOY": [
+      {
+        "year": 2023,
+        "count": 515,
+        "share": 0.011594,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 517,
+        "share": 0.01167,
+        "yoy_change": 7.6e-05
+      },
+      {
+        "year": 2025,
+        "count": 580,
+        "share": 0.012277,
+        "yoy_change": 0.000607
+      },
+      {
+        "year": 2026,
+        "count": 589,
+        "share": 0.012612,
+        "yoy_change": 0.000335
       }
     ],
     "GOLDEN RETR": [
@@ -338,238 +650,134 @@
         "yoy_change": -0.000529
       }
     ],
-    "WEST HIGHLAND": [
+    "PUG": [
       {
         "year": 2023,
-        "count": 337,
-        "share": 0.007587,
+        "count": 475,
+        "share": 0.010693,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 304,
-        "share": 0.006862,
-        "yoy_change": -0.000725
+        "count": 457,
+        "share": 0.010315,
+        "yoy_change": -0.000378
       },
       {
         "year": 2025,
-        "count": 328,
-        "share": 0.006943,
-        "yoy_change": 8.1e-05
+        "count": 438,
+        "share": 0.009272,
+        "yoy_change": -0.001043
       },
       {
         "year": 2026,
-        "count": 312,
-        "share": 0.006681,
-        "yoy_change": -0.000262
+        "count": 430,
+        "share": 0.009207,
+        "yoy_change": -6.5e-05
       }
     ],
-    "AFFENPINSCHER": [
+    "BOXER": [
       {
         "year": 2023,
-        "count": 9,
-        "share": 0.000203,
+        "count": 512,
+        "share": 0.011526,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": -0.000113
+        "count": 513,
+        "share": 0.011579,
+        "yoy_change": 5.3e-05
       },
       {
         "year": 2025,
-        "count": 10,
-        "share": 0.000212,
-        "yoy_change": 0.000122
+        "count": 492,
+        "share": 0.010415,
+        "yoy_change": -0.001164
       },
       {
         "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": -0.000105
+        "count": 477,
+        "share": 0.010213,
+        "yoy_change": -0.000202
       }
     ],
-    "ENG COCKER SPAN": [
+    "GERM SHEPHERD": [
       {
         "year": 2023,
-        "count": 56,
-        "share": 0.001261,
+        "count": 2176,
+        "share": 0.048986,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 62,
-        "share": 0.001399,
-        "yoy_change": 0.000138
+        "count": 2139,
+        "share": 0.048281,
+        "yoy_change": -0.000705
       },
       {
         "year": 2025,
-        "count": 78,
-        "share": 0.001651,
-        "yoy_change": 0.000252
+        "count": 2183,
+        "share": 0.04621,
+        "yoy_change": -0.002071
       },
       {
         "year": 2026,
-        "count": 63,
-        "share": 0.001349,
-        "yoy_change": -0.000302
+        "count": 2126,
+        "share": 0.045522,
+        "yoy_change": -0.000688
       }
     ],
-    "DACHSHUND": [
+    "SCHNAUZER MIN": [
       {
         "year": 2023,
-        "count": 329,
-        "share": 0.007406,
+        "count": 547,
+        "share": 0.012314,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 309,
-        "share": 0.006975,
-        "yoy_change": -0.000431
+        "count": 547,
+        "share": 0.012347,
+        "yoy_change": 3.3e-05
       },
       {
         "year": 2025,
-        "count": 331,
-        "share": 0.007007,
-        "yoy_change": 3.2e-05
+        "count": 565,
+        "share": 0.01196,
+        "yoy_change": -0.000387
       },
       {
         "year": 2026,
-        "count": 296,
-        "share": 0.006338,
-        "yoy_change": -0.000669
+        "count": 537,
+        "share": 0.011498,
+        "yoy_change": -0.000462
       }
     ],
-    "LABRADOR RETR": [
+    "PORT WATER DOG": [
       {
         "year": 2023,
-        "count": 4564,
-        "share": 0.102744,
+        "count": 421,
+        "share": 0.009477,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 4371,
-        "share": 0.098661,
-        "yoy_change": -0.004083
+        "count": 382,
+        "share": 0.008622,
+        "yoy_change": -0.000855
       },
       {
         "year": 2025,
-        "count": 4525,
-        "share": 0.095785,
-        "yoy_change": -0.002876
+        "count": 412,
+        "share": 0.008721,
+        "yoy_change": 9.9e-05
       },
       {
         "year": 2026,
-        "count": 4197,
-        "share": 0.089866,
-        "yoy_change": -0.005919
-      }
-    ],
-    "PEKINGESE": [
-      {
-        "year": 2023,
-        "count": 60,
-        "share": 0.001351,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 60,
-        "share": 0.001354,
-        "yoy_change": 3e-06
-      },
-      {
-        "year": 2025,
-        "count": 59,
-        "share": 0.001249,
-        "yoy_change": -0.000105
-      },
-      {
-        "year": 2026,
-        "count": 50,
-        "share": 0.001071,
-        "yoy_change": -0.000178
-      }
-    ],
-    "POODLE TOY": [
-      {
-        "year": 2023,
-        "count": 515,
-        "share": 0.011594,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 517,
-        "share": 0.01167,
-        "yoy_change": 7.6e-05
-      },
-      {
-        "year": 2025,
-        "count": 580,
-        "share": 0.012277,
-        "yoy_change": 0.000607
-      },
-      {
-        "year": 2026,
-        "count": 589,
-        "share": 0.012612,
-        "yoy_change": 0.000335
-      }
-    ],
-    "CHIHUAHUA SH": [
-      {
-        "year": 2023,
-        "count": 1361,
-        "share": 0.030639,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1368,
-        "share": 0.030878,
-        "yoy_change": 0.000239
-      },
-      {
-        "year": 2025,
-        "count": 1469,
-        "share": 0.031096,
-        "yoy_change": 0.000218
-      },
-      {
-        "year": 2026,
-        "count": 1522,
-        "share": 0.032589,
-        "yoy_change": 0.001493
-      }
-    ],
-    "OLDENG SHEEPDOG": [
-      {
-        "year": 2023,
-        "count": 148,
-        "share": 0.003332,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 148,
-        "share": 0.003341,
-        "yoy_change": 9e-06
-      },
-      {
-        "year": 2025,
-        "count": 164,
-        "share": 0.003472,
-        "yoy_change": 0.000131
-      },
-      {
-        "year": 2026,
-        "count": 140,
-        "share": 0.002998,
-        "yoy_change": -0.000474
+        "count": 381,
+        "share": 0.008158,
+        "yoy_change": -0.000563
       }
     ],
     "POODLE STND": [
@@ -624,58 +832,6 @@
         "yoy_change": -0.000102
       }
     ],
-    "GERM SHEPHERD": [
-      {
-        "year": 2023,
-        "count": 2176,
-        "share": 0.048986,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 2139,
-        "share": 0.048281,
-        "yoy_change": -0.000705
-      },
-      {
-        "year": 2025,
-        "count": 2183,
-        "share": 0.04621,
-        "yoy_change": -0.002071
-      },
-      {
-        "year": 2026,
-        "count": 2126,
-        "share": 0.045522,
-        "yoy_change": -0.000688
-      }
-    ],
-    "AMER ESKIMO": [
-      {
-        "year": 2023,
-        "count": 148,
-        "share": 0.003332,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 141,
-        "share": 0.003183,
-        "yoy_change": -0.000149
-      },
-      {
-        "year": 2025,
-        "count": 135,
-        "share": 0.002858,
-        "yoy_change": -0.000325
-      },
-      {
-        "year": 2026,
-        "count": 130,
-        "share": 0.002784,
-        "yoy_change": -7.4e-05
-      }
-    ],
     "RAT TERRIER": [
       {
         "year": 2023,
@@ -702,30 +858,160 @@
         "yoy_change": -0.000191
       }
     ],
-    "COTON DE TULEAR": [
+    "CHIHUAHUA LH": [
       {
         "year": 2023,
-        "count": 187,
-        "share": 0.00421,
+        "count": 82,
+        "share": 0.001846,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 187,
-        "share": 0.004221,
-        "yoy_change": 1.1e-05
+        "count": 118,
+        "share": 0.002663,
+        "yoy_change": 0.000817
       },
       {
         "year": 2025,
-        "count": 188,
-        "share": 0.00398,
-        "yoy_change": -0.000241
+        "count": 118,
+        "share": 0.002498,
+        "yoy_change": -0.000165
       },
       {
         "year": 2026,
-        "count": 153,
-        "share": 0.003276,
-        "yoy_change": -0.000704
+        "count": 91,
+        "share": 0.001948,
+        "yoy_change": -0.00055
+      }
+    ],
+    "AFFENPINSCHER": [
+      {
+        "year": 2023,
+        "count": 9,
+        "share": 0.000203,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": -0.000113
+      },
+      {
+        "year": 2025,
+        "count": 10,
+        "share": 0.000212,
+        "yoy_change": 0.000122
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": -0.000105
+      }
+    ],
+    "ENG COCKER SPAN": [
+      {
+        "year": 2023,
+        "count": 56,
+        "share": 0.001261,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 62,
+        "share": 0.001399,
+        "yoy_change": 0.000138
+      },
+      {
+        "year": 2025,
+        "count": 78,
+        "share": 0.001651,
+        "yoy_change": 0.000252
+      },
+      {
+        "year": 2026,
+        "count": 63,
+        "share": 0.001349,
+        "yoy_change": -0.000302
+      }
+    ],
+    "PEKINGESE": [
+      {
+        "year": 2023,
+        "count": 60,
+        "share": 0.001351,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 60,
+        "share": 0.001354,
+        "yoy_change": 3e-06
+      },
+      {
+        "year": 2025,
+        "count": 59,
+        "share": 0.001249,
+        "yoy_change": -0.000105
+      },
+      {
+        "year": 2026,
+        "count": 50,
+        "share": 0.001071,
+        "yoy_change": -0.000178
+      }
+    ],
+    "CHINESE CRESTED": [
+      {
+        "year": 2023,
+        "count": 43,
+        "share": 0.000968,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 47,
+        "share": 0.001061,
+        "yoy_change": 9.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 39,
+        "share": 0.000826,
+        "yoy_change": -0.000235
+      },
+      {
+        "year": 2026,
+        "count": 29,
+        "share": 0.000621,
+        "yoy_change": -0.000205
+      }
+    ],
+    "BASENJI": [
+      {
+        "year": 2023,
+        "count": 49,
+        "share": 0.001103,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 43,
+        "share": 0.000971,
+        "yoy_change": -0.000132
+      },
+      {
+        "year": 2025,
+        "count": 47,
+        "share": 0.000995,
+        "yoy_change": 2.4e-05
+      },
+      {
+        "year": 2026,
+        "count": 43,
+        "share": 0.000921,
+        "yoy_change": -7.4e-05
       }
     ],
     "WHIPPET": [
@@ -752,32 +1038,6 @@
         "count": 185,
         "share": 0.003961,
         "yoy_change": -0.000124
-      }
-    ],
-    "BASSET HOUND": [
-      {
-        "year": 2023,
-        "count": 80,
-        "share": 0.001801,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 76,
-        "share": 0.001715,
-        "yoy_change": -8.6e-05
-      },
-      {
-        "year": 2025,
-        "count": 79,
-        "share": 0.001672,
-        "yoy_change": -4.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 71,
-        "share": 0.00152,
-        "yoy_change": -0.000152
       }
     ],
     "CAIRN TERRIER": [
@@ -858,214 +1118,6 @@
         "yoy_change": -0.000646
       }
     ],
-    "AUST SHEPHERD": [
-      {
-        "year": 2023,
-        "count": 1104,
-        "share": 0.024853,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1146,
-        "share": 0.025867,
-        "yoy_change": 0.001014
-      },
-      {
-        "year": 2025,
-        "count": 1264,
-        "share": 0.026756,
-        "yoy_change": 0.000889
-      },
-      {
-        "year": 2026,
-        "count": 1203,
-        "share": 0.025759,
-        "yoy_change": -0.000997
-      }
-    ],
-    "LHASA APSO": [
-      {
-        "year": 2023,
-        "count": 101,
-        "share": 0.002274,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 89,
-        "share": 0.002009,
-        "yoy_change": -0.000265
-      },
-      {
-        "year": 2025,
-        "count": 77,
-        "share": 0.00163,
-        "yoy_change": -0.000379
-      },
-      {
-        "year": 2026,
-        "count": 71,
-        "share": 0.00152,
-        "yoy_change": -0.00011
-      }
-    ],
-    "HAVANESE": [
-      {
-        "year": 2023,
-        "count": 573,
-        "share": 0.012899,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 586,
-        "share": 0.013227,
-        "yoy_change": 0.000328
-      },
-      {
-        "year": 2025,
-        "count": 658,
-        "share": 0.013929,
-        "yoy_change": 0.000702
-      },
-      {
-        "year": 2026,
-        "count": 575,
-        "share": 0.012312,
-        "yoy_change": -0.001617
-      }
-    ],
-    "BOXER": [
-      {
-        "year": 2023,
-        "count": 512,
-        "share": 0.011526,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 513,
-        "share": 0.011579,
-        "yoy_change": 5.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 492,
-        "share": 0.010415,
-        "yoy_change": -0.001164
-      },
-      {
-        "year": 2026,
-        "count": 477,
-        "share": 0.010213,
-        "yoy_change": -0.000202
-      }
-    ],
-    "PORT WATER DOG": [
-      {
-        "year": 2023,
-        "count": 421,
-        "share": 0.009477,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 382,
-        "share": 0.008622,
-        "yoy_change": -0.000855
-      },
-      {
-        "year": 2025,
-        "count": 412,
-        "share": 0.008721,
-        "yoy_change": 9.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 381,
-        "share": 0.008158,
-        "yoy_change": -0.000563
-      }
-    ],
-    "POMERANIAN": [
-      {
-        "year": 2023,
-        "count": 685,
-        "share": 0.015421,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 672,
-        "share": 0.015168,
-        "yoy_change": -0.000253
-      },
-      {
-        "year": 2025,
-        "count": 733,
-        "share": 0.015516,
-        "yoy_change": 0.000348
-      },
-      {
-        "year": 2026,
-        "count": 743,
-        "share": 0.015909,
-        "yoy_change": 0.000393
-      }
-    ],
-    "BEAGLE": [
-      {
-        "year": 2023,
-        "count": 860,
-        "share": 0.01936,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 782,
-        "share": 0.017651,
-        "yoy_change": -0.001709
-      },
-      {
-        "year": 2025,
-        "count": 778,
-        "share": 0.016469,
-        "yoy_change": -0.001182
-      },
-      {
-        "year": 2026,
-        "count": 766,
-        "share": 0.016402,
-        "yoy_change": -6.7e-05
-      }
-    ],
-    "BRITTANY": [
-      {
-        "year": 2023,
-        "count": 111,
-        "share": 0.002499,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 118,
-        "share": 0.002663,
-        "yoy_change": 0.000164
-      },
-      {
-        "year": 2025,
-        "count": 123,
-        "share": 0.002604,
-        "yoy_change": -5.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 110,
-        "share": 0.002355,
-        "yoy_change": -0.000249
-      }
-    ],
     "SCOT TERRIER": [
       {
         "year": 2023,
@@ -1092,82 +1144,30 @@
         "yoy_change": -6e-06
       }
     ],
-    "BORDER COLLIE": [
+    "OLDENG SHEEPDOG": [
       {
         "year": 2023,
-        "count": 924,
-        "share": 0.020801,
+        "count": 148,
+        "share": 0.003332,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 927,
-        "share": 0.020924,
-        "yoy_change": 0.000123
+        "count": 148,
+        "share": 0.003341,
+        "yoy_change": 9e-06
       },
       {
         "year": 2025,
-        "count": 966,
-        "share": 0.020448,
-        "yoy_change": -0.000476
+        "count": 164,
+        "share": 0.003472,
+        "yoy_change": 0.000131
       },
       {
         "year": 2026,
-        "count": 944,
-        "share": 0.020213,
-        "yoy_change": -0.000235
-      }
-    ],
-    "CHINESE CRESTED": [
-      {
-        "year": 2023,
-        "count": 43,
-        "share": 0.000968,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 47,
-        "share": 0.001061,
-        "yoy_change": 9.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 39,
-        "share": 0.000826,
-        "yoy_change": -0.000235
-      },
-      {
-        "year": 2026,
-        "count": 29,
-        "share": 0.000621,
-        "yoy_change": -0.000205
-      }
-    ],
-    "CHIHUAHUA LH": [
-      {
-        "year": 2023,
-        "count": 82,
-        "share": 0.001846,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 118,
-        "share": 0.002663,
-        "yoy_change": 0.000817
-      },
-      {
-        "year": 2025,
-        "count": 118,
-        "share": 0.002498,
-        "yoy_change": -0.000165
-      },
-      {
-        "year": 2026,
-        "count": 91,
-        "share": 0.001948,
-        "yoy_change": -0.00055
+        "count": 140,
+        "share": 0.002998,
+        "yoy_change": -0.000474
       }
     ],
     "BOSTON TERRIER": [
@@ -1222,30 +1222,30 @@
         "yoy_change": -0.000104
       }
     ],
-    "MIN PINSCHER": [
+    "VIZSLA": [
       {
         "year": 2023,
-        "count": 170,
-        "share": 0.003827,
+        "count": 183,
+        "share": 0.00412,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 165,
-        "share": 0.003724,
-        "yoy_change": -0.000103
+        "count": 172,
+        "share": 0.003882,
+        "yoy_change": -0.000238
       },
       {
         "year": 2025,
-        "count": 165,
-        "share": 0.003493,
-        "yoy_change": -0.000231
+        "count": 182,
+        "share": 0.003853,
+        "yoy_change": -2.9e-05
       },
       {
         "year": 2026,
-        "count": 139,
-        "share": 0.002976,
-        "yoy_change": -0.000517
+        "count": 160,
+        "share": 0.003426,
+        "yoy_change": -0.000427
       }
     ],
     "TIBETAN TERR": [
@@ -1298,6 +1298,32 @@
         "count": 242,
         "share": 0.005182,
         "yoy_change": -0.000851
+      }
+    ],
+    "MIN PINSCHER": [
+      {
+        "year": 2023,
+        "count": 170,
+        "share": 0.003827,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 165,
+        "share": 0.003724,
+        "yoy_change": -0.000103
+      },
+      {
+        "year": 2025,
+        "count": 165,
+        "share": 0.003493,
+        "yoy_change": -0.000231
+      },
+      {
+        "year": 2026,
+        "count": 139,
+        "share": 0.002976,
+        "yoy_change": -0.000517
       }
     ],
     "PAPILLON": [
@@ -1482,110 +1508,6 @@
         "yoy_change": 2.2e-05
       }
     ],
-    "BRUSS GRIFFON": [
-      {
-        "year": 2023,
-        "count": 47,
-        "share": 0.001058,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 46,
-        "share": 0.001038,
-        "yoy_change": -2e-05
-      },
-      {
-        "year": 2025,
-        "count": 45,
-        "share": 0.000953,
-        "yoy_change": -8.5e-05
-      },
-      {
-        "year": 2026,
-        "count": 40,
-        "share": 0.000856,
-        "yoy_change": -9.7e-05
-      }
-    ],
-    "GREAT PYRENEES": [
-      {
-        "year": 2023,
-        "count": 101,
-        "share": 0.002274,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 102,
-        "share": 0.002302,
-        "yoy_change": 2.8e-05
-      },
-      {
-        "year": 2025,
-        "count": 115,
-        "share": 0.002434,
-        "yoy_change": 0.000132
-      },
-      {
-        "year": 2026,
-        "count": 102,
-        "share": 0.002184,
-        "yoy_change": -0.00025
-      }
-    ],
-    "VIZSLA": [
-      {
-        "year": 2023,
-        "count": 183,
-        "share": 0.00412,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 172,
-        "share": 0.003882,
-        "yoy_change": -0.000238
-      },
-      {
-        "year": 2025,
-        "count": 182,
-        "share": 0.003853,
-        "yoy_change": -2.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 160,
-        "share": 0.003426,
-        "yoy_change": -0.000427
-      }
-    ],
-    "NORWICH TERRIER": [
-      {
-        "year": 2023,
-        "count": 21,
-        "share": 0.000473,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 24,
-        "share": 0.000542,
-        "yoy_change": 6.9e-05
-      },
-      {
-        "year": 2025,
-        "count": 25,
-        "share": 0.000529,
-        "yoy_change": -1.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 21,
-        "share": 0.00045,
-        "yoy_change": -7.9e-05
-      }
-    ],
     "WELSH TERRIER": [
       {
         "year": 2023,
@@ -1638,30 +1560,134 @@
         "yoy_change": -0.000589
       }
     ],
-    "MIXED": [
+    "DACHSHUND LH": [
       {
         "year": 2023,
-        "count": 59,
-        "share": 0.001328,
+        "count": 34,
+        "share": 0.000765,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 66,
-        "share": 0.00149,
-        "yoy_change": 0.000162
+        "count": 43,
+        "share": 0.000971,
+        "yoy_change": 0.000206
       },
       {
         "year": 2025,
-        "count": 55,
-        "share": 0.001164,
-        "yoy_change": -0.000326
+        "count": 42,
+        "share": 0.000889,
+        "yoy_change": -8.2e-05
       },
       {
         "year": 2026,
-        "count": 50,
-        "share": 0.001071,
-        "yoy_change": -9.3e-05
+        "count": 31,
+        "share": 0.000664,
+        "yoy_change": -0.000225
+      }
+    ],
+    "NORWICH TERRIER": [
+      {
+        "year": 2023,
+        "count": 21,
+        "share": 0.000473,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 24,
+        "share": 0.000542,
+        "yoy_change": 6.9e-05
+      },
+      {
+        "year": 2025,
+        "count": 25,
+        "share": 0.000529,
+        "yoy_change": -1.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 21,
+        "share": 0.00045,
+        "yoy_change": -7.9e-05
+      }
+    ],
+    "AMER BULLDOG": [
+      {
+        "year": 2023,
+        "count": 831,
+        "share": 0.018707,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 909,
+        "share": 0.020518,
+        "yoy_change": 0.001811
+      },
+      {
+        "year": 2025,
+        "count": 940,
+        "share": 0.019898,
+        "yoy_change": -0.00062
+      },
+      {
+        "year": 2026,
+        "count": 950,
+        "share": 0.020341,
+        "yoy_change": 0.000443
+      }
+    ],
+    "GREAT PYRENEES": [
+      {
+        "year": 2023,
+        "count": 101,
+        "share": 0.002274,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 102,
+        "share": 0.002302,
+        "yoy_change": 2.8e-05
+      },
+      {
+        "year": 2025,
+        "count": 115,
+        "share": 0.002434,
+        "yoy_change": 0.000132
+      },
+      {
+        "year": 2026,
+        "count": 102,
+        "share": 0.002184,
+        "yoy_change": -0.00025
+      }
+    ],
+    "TERRIER": [
+      {
+        "year": 2023,
+        "count": 554,
+        "share": 0.012472,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 540,
+        "share": 0.012189,
+        "yoy_change": -0.000283
+      },
+      {
+        "year": 2025,
+        "count": 561,
+        "share": 0.011875,
+        "yoy_change": -0.000314
+      },
+      {
+        "year": 2026,
+        "count": 493,
+        "share": 0.010556,
+        "yoy_change": -0.001319
       }
     ],
     "TOY FOX TERRIER": [
@@ -1742,30 +1768,56 @@
         "yoy_change": 9.1e-05
       }
     ],
-    "AMER BULLDOG": [
+    "BRUSS GRIFFON": [
       {
         "year": 2023,
-        "count": 831,
-        "share": 0.018707,
+        "count": 47,
+        "share": 0.001058,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 909,
-        "share": 0.020518,
-        "yoy_change": 0.001811
+        "count": 46,
+        "share": 0.001038,
+        "yoy_change": -2e-05
       },
       {
         "year": 2025,
-        "count": 940,
-        "share": 0.019898,
-        "yoy_change": -0.00062
+        "count": 45,
+        "share": 0.000953,
+        "yoy_change": -8.5e-05
       },
       {
         "year": 2026,
-        "count": 949,
-        "share": 0.02032,
-        "yoy_change": 0.000422
+        "count": 40,
+        "share": 0.000856,
+        "yoy_change": -9.7e-05
+      }
+    ],
+    "MIXED": [
+      {
+        "year": 2023,
+        "count": 59,
+        "share": 0.001328,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 66,
+        "share": 0.00149,
+        "yoy_change": 0.000162
+      },
+      {
+        "year": 2025,
+        "count": 55,
+        "share": 0.001164,
+        "yoy_change": -0.000326
+      },
+      {
+        "year": 2026,
+        "count": 50,
+        "share": 0.001071,
+        "yoy_change": -9.3e-05
       }
     ],
     "SCHNAUZER STAND": [
@@ -1846,162 +1898,6 @@
         "yoy_change": -0.001434
       }
     ],
-    "TERRIER": [
-      {
-        "year": 2023,
-        "count": 554,
-        "share": 0.012472,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 540,
-        "share": 0.012189,
-        "yoy_change": -0.000283
-      },
-      {
-        "year": 2025,
-        "count": 561,
-        "share": 0.011875,
-        "yoy_change": -0.000314
-      },
-      {
-        "year": 2026,
-        "count": 493,
-        "share": 0.010556,
-        "yoy_change": -0.001319
-      }
-    ],
-    "BELG MALINOIS": [
-      {
-        "year": 2023,
-        "count": 99,
-        "share": 0.002229,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 108,
-        "share": 0.002438,
-        "yoy_change": 0.000209
-      },
-      {
-        "year": 2025,
-        "count": 107,
-        "share": 0.002265,
-        "yoy_change": -0.000173
-      },
-      {
-        "year": 2026,
-        "count": 94,
-        "share": 0.002013,
-        "yoy_change": -0.000252
-      }
-    ],
-    "JINDO": [
-      {
-        "year": 2023,
-        "count": 117,
-        "share": 0.002634,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 150,
-        "share": 0.003386,
-        "yoy_change": 0.000752
-      },
-      {
-        "year": 2025,
-        "count": 195,
-        "share": 0.004128,
-        "yoy_change": 0.000742
-      },
-      {
-        "year": 2026,
-        "count": 177,
-        "share": 0.00379,
-        "yoy_change": -0.000338
-      }
-    ],
-    "PUG-POO": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "ENG COONHOUND": [
-      {
-        "year": 2023,
-        "count": 48,
-        "share": 0.001081,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 44,
-        "share": 0.000993,
-        "yoy_change": -8.8e-05
-      },
-      {
-        "year": 2025,
-        "count": 49,
-        "share": 0.001037,
-        "yoy_change": 4.4e-05
-      },
-      {
-        "year": 2026,
-        "count": 38,
-        "share": 0.000814,
-        "yoy_change": -0.000223
-      }
-    ],
-    "DACHSHUND LH": [
-      {
-        "year": 2023,
-        "count": 34,
-        "share": 0.000765,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 43,
-        "share": 0.000971,
-        "yoy_change": 0.000206
-      },
-      {
-        "year": 2025,
-        "count": 42,
-        "share": 0.000889,
-        "yoy_change": -8.2e-05
-      },
-      {
-        "year": 2026,
-        "count": 31,
-        "share": 0.000664,
-        "yoy_change": -0.000225
-      }
-    ],
     "COLLIE SMOOTH": [
       {
         "year": 2023,
@@ -2028,56 +1924,30 @@
         "yoy_change": -0.000259
       }
     ],
-    "POLISH LOWLAND": [
+    "PUG-POO": [
       {
         "year": 2023,
-        "count": 8,
-        "share": 0.00018,
+        "count": 1,
+        "share": 2.3e-05,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 9,
-        "share": 0.000203,
-        "yoy_change": 2.3e-05
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
       },
       {
         "year": 2025,
-        "count": 8,
-        "share": 0.000169,
-        "yoy_change": -3.4e-05
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
       },
       {
         "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": -6.2e-05
-      }
-    ],
-    "FOX TERR WIRE": [
-      {
-        "year": 2023,
-        "count": 56,
-        "share": 0.001261,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 52,
-        "share": 0.001174,
-        "yoy_change": -8.7e-05
-      },
-      {
-        "year": 2025,
-        "count": 55,
-        "share": 0.001164,
-        "yoy_change": -1e-05
-      },
-      {
-        "year": 2026,
-        "count": 48,
-        "share": 0.001028,
-        "yoy_change": -0.000136
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
       }
     ],
     "DUTCH SHEEPDOG": [
@@ -2132,56 +2002,56 @@
         "yoy_change": -0.000137
       }
     ],
-    "DOBERMAN PINSCHER": [
+    "POLISH LOWLAND": [
       {
         "year": 2023,
-        "count": 279,
-        "share": 0.006281,
+        "count": 8,
+        "share": 0.00018,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 268,
-        "share": 0.006049,
-        "yoy_change": -0.000232
+        "count": 9,
+        "share": 0.000203,
+        "yoy_change": 2.3e-05
       },
       {
         "year": 2025,
-        "count": 270,
-        "share": 0.005715,
-        "yoy_change": -0.000334
+        "count": 8,
+        "share": 0.000169,
+        "yoy_change": -3.4e-05
       },
       {
         "year": 2026,
-        "count": 282,
-        "share": 0.006038,
-        "yoy_change": 0.000323
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": -6.2e-05
       }
     ],
-    "ROTTWEILER": [
+    "FOX TERR WIRE": [
       {
         "year": 2023,
-        "count": 422,
-        "share": 0.0095,
+        "count": 56,
+        "share": 0.001261,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 402,
-        "share": 0.009074,
-        "yoy_change": -0.000426
+        "count": 52,
+        "share": 0.001174,
+        "yoy_change": -8.7e-05
       },
       {
         "year": 2025,
-        "count": 390,
-        "share": 0.008256,
-        "yoy_change": -0.000818
+        "count": 55,
+        "share": 0.001164,
+        "yoy_change": -1e-05
       },
       {
         "year": 2026,
-        "count": 388,
-        "share": 0.008308,
-        "yoy_change": 5.2e-05
+        "count": 48,
+        "share": 0.001028,
+        "yoy_change": -0.000136
       }
     ],
     "SHIH POO": [
@@ -2236,6 +2106,110 @@
         "yoy_change": -1.6e-05
       }
     ],
+    "JINDO": [
+      {
+        "year": 2023,
+        "count": 117,
+        "share": 0.002634,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 150,
+        "share": 0.003386,
+        "yoy_change": 0.000752
+      },
+      {
+        "year": 2025,
+        "count": 195,
+        "share": 0.004128,
+        "yoy_change": 0.000742
+      },
+      {
+        "year": 2026,
+        "count": 177,
+        "share": 0.00379,
+        "yoy_change": -0.000338
+      }
+    ],
+    "ENG COONHOUND": [
+      {
+        "year": 2023,
+        "count": 48,
+        "share": 0.001081,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 44,
+        "share": 0.000993,
+        "yoy_change": -8.8e-05
+      },
+      {
+        "year": 2025,
+        "count": 49,
+        "share": 0.001037,
+        "yoy_change": 4.4e-05
+      },
+      {
+        "year": 2026,
+        "count": 38,
+        "share": 0.000814,
+        "yoy_change": -0.000223
+      }
+    ],
+    "DOBERMAN PINSCHER": [
+      {
+        "year": 2023,
+        "count": 279,
+        "share": 0.006281,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 268,
+        "share": 0.006049,
+        "yoy_change": -0.000232
+      },
+      {
+        "year": 2025,
+        "count": 270,
+        "share": 0.005715,
+        "yoy_change": -0.000334
+      },
+      {
+        "year": 2026,
+        "count": 282,
+        "share": 0.006038,
+        "yoy_change": 0.000323
+      }
+    ],
+    "BELG MALINOIS": [
+      {
+        "year": 2023,
+        "count": 99,
+        "share": 0.002229,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 108,
+        "share": 0.002438,
+        "yoy_change": 0.000209
+      },
+      {
+        "year": 2025,
+        "count": 107,
+        "share": 0.002265,
+        "yoy_change": -0.000173
+      },
+      {
+        "year": 2026,
+        "count": 94,
+        "share": 0.002013,
+        "yoy_change": -0.000252
+      }
+    ],
     "KERRY BLUE TERR": [
       {
         "year": 2023,
@@ -2262,84 +2236,6 @@
         "yoy_change": -8.3e-05
       }
     ],
-    "KARELIAN BEAR": [
-      {
-        "year": 2023,
-        "count": 6,
-        "share": 0.000135,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 3,
-        "share": 6.8e-05,
-        "yoy_change": -6.7e-05
-      },
-      {
-        "year": 2025,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": -4e-06
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": -2.1e-05
-      }
-    ],
-    "PULI": [
-      {
-        "year": 2023,
-        "count": 14,
-        "share": 0.000315,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 10,
-        "share": 0.000226,
-        "yoy_change": -8.9e-05
-      },
-      {
-        "year": 2025,
-        "count": 8,
-        "share": 0.000169,
-        "yoy_change": -5.7e-05
-      },
-      {
-        "year": 2026,
-        "count": 11,
-        "share": 0.000236,
-        "yoy_change": 6.7e-05
-      }
-    ],
-    "ENG SPRNGR SPAN": [
-      {
-        "year": 2023,
-        "count": 200,
-        "share": 0.004502,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 194,
-        "share": 0.004379,
-        "yoy_change": -0.000123
-      },
-      {
-        "year": 2025,
-        "count": 205,
-        "share": 0.004339,
-        "yoy_change": -4e-05
-      },
-      {
-        "year": 2026,
-        "count": 186,
-        "share": 0.003983,
-        "yoy_change": -0.000356
-      }
-    ],
     "EURASIER": [
       {
         "year": 2023,
@@ -2364,58 +2260,6 @@
         "count": 14,
         "share": 0.0003,
         "yoy_change": -0.000145
-      }
-    ],
-    "ALASKAN HUSKY": [
-      {
-        "year": 2023,
-        "count": 86,
-        "share": 0.001936,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 72,
-        "share": 0.001625,
-        "yoy_change": -0.000311
-      },
-      {
-        "year": 2025,
-        "count": 69,
-        "share": 0.001461,
-        "yoy_change": -0.000164
-      },
-      {
-        "year": 2026,
-        "count": 64,
-        "share": 0.00137,
-        "yoy_change": -9.1e-05
-      }
-    ],
-    "PBGV": [
-      {
-        "year": 2023,
-        "count": 7,
-        "share": 0.000158,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 5,
-        "share": 0.000113,
-        "yoy_change": -4.5e-05
-      },
-      {
-        "year": 2025,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": -4.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 0.0
       }
     ],
     "ALASK MALAMUTE": [
@@ -2496,6 +2340,58 @@
         "yoy_change": 2.5e-05
       }
     ],
+    "ALASKAN HUSKY": [
+      {
+        "year": 2023,
+        "count": 86,
+        "share": 0.001936,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 72,
+        "share": 0.001625,
+        "yoy_change": -0.000311
+      },
+      {
+        "year": 2025,
+        "count": 69,
+        "share": 0.001461,
+        "yoy_change": -0.000164
+      },
+      {
+        "year": 2026,
+        "count": 64,
+        "share": 0.00137,
+        "yoy_change": -9.1e-05
+      }
+    ],
+    "PBGV": [
+      {
+        "year": 2023,
+        "count": 7,
+        "share": 0.000158,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 5,
+        "share": 0.000113,
+        "yoy_change": -4.5e-05
+      },
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": -4.9e-05
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 0.0
+      }
+    ],
     "SAMOYED": [
       {
         "year": 2023,
@@ -2572,6 +2468,162 @@
         "count": 203,
         "share": 0.004347,
         "yoy_change": -0.000289
+      }
+    ],
+    "PULI": [
+      {
+        "year": 2023,
+        "count": 14,
+        "share": 0.000315,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 10,
+        "share": 0.000226,
+        "yoy_change": -8.9e-05
+      },
+      {
+        "year": 2025,
+        "count": 8,
+        "share": 0.000169,
+        "yoy_change": -5.7e-05
+      },
+      {
+        "year": 2026,
+        "count": 11,
+        "share": 0.000236,
+        "yoy_change": 6.7e-05
+      }
+    ],
+    "ENG SPRNGR SPAN": [
+      {
+        "year": 2023,
+        "count": 200,
+        "share": 0.004502,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 194,
+        "share": 0.004379,
+        "yoy_change": -0.000123
+      },
+      {
+        "year": 2025,
+        "count": 205,
+        "share": 0.004339,
+        "yoy_change": -4e-05
+      },
+      {
+        "year": 2026,
+        "count": 186,
+        "share": 0.003983,
+        "yoy_change": -0.000356
+      }
+    ],
+    "KARELIAN BEAR": [
+      {
+        "year": 2023,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 3,
+        "share": 6.8e-05,
+        "yoy_change": -6.7e-05
+      },
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": -4e-06
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": -2.1e-05
+      }
+    ],
+    "ROTTWEILER": [
+      {
+        "year": 2023,
+        "count": 422,
+        "share": 0.0095,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 402,
+        "share": 0.009074,
+        "yoy_change": -0.000426
+      },
+      {
+        "year": 2025,
+        "count": 390,
+        "share": 0.008256,
+        "yoy_change": -0.000818
+      },
+      {
+        "year": 2026,
+        "count": 388,
+        "share": 0.008308,
+        "yoy_change": 5.2e-05
+      }
+    ],
+    "DANDIE DINMONT": [
+      {
+        "year": 2023,
+        "count": 5,
+        "share": 0.000113,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": -2.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 4,
+        "share": 8.5e-05,
+        "yoy_change": -5e-06
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": 2.2e-05
+      }
+    ],
+    "PRESA CANARIO": [
+      {
+        "year": 2023,
+        "count": 52,
+        "share": 0.001171,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 60,
+        "share": 0.001354,
+        "yoy_change": 0.000183
+      },
+      {
+        "year": 2025,
+        "count": 52,
+        "share": 0.001101,
+        "yoy_change": -0.000253
+      },
+      {
+        "year": 2026,
+        "count": 44,
+        "share": 0.000942,
+        "yoy_change": -0.000159
       }
     ],
     "FINNISH SPITZ": [
@@ -2704,162 +2756,6 @@
         "yoy_change": 3.4e-05
       }
     ],
-    "DANDIE DINMONT": [
-      {
-        "year": 2023,
-        "count": 5,
-        "share": 0.000113,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": -2.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 4,
-        "share": 8.5e-05,
-        "yoy_change": -5e-06
-      },
-      {
-        "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": 2.2e-05
-      }
-    ],
-    "PRESA CANARIO": [
-      {
-        "year": 2023,
-        "count": 52,
-        "share": 0.001171,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 60,
-        "share": 0.001354,
-        "yoy_change": 0.000183
-      },
-      {
-        "year": 2025,
-        "count": 52,
-        "share": 0.001101,
-        "yoy_change": -0.000253
-      },
-      {
-        "year": 2026,
-        "count": 44,
-        "share": 0.000942,
-        "yoy_change": -0.000159
-      }
-    ],
-    "POINTER": [
-      {
-        "year": 2023,
-        "count": 57,
-        "share": 0.001283,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 72,
-        "share": 0.001625,
-        "yoy_change": 0.000342
-      },
-      {
-        "year": 2025,
-        "count": 83,
-        "share": 0.001757,
-        "yoy_change": 0.000132
-      },
-      {
-        "year": 2026,
-        "count": 76,
-        "share": 0.001627,
-        "yoy_change": -0.00013
-      }
-    ],
-    "AMER FOXHOUND": [
-      {
-        "year": 2023,
-        "count": 23,
-        "share": 0.000518,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 20,
-        "share": 0.000451,
-        "yoy_change": -6.7e-05
-      },
-      {
-        "year": 2025,
-        "count": 16,
-        "share": 0.000339,
-        "yoy_change": -0.000112
-      },
-      {
-        "year": 2026,
-        "count": 11,
-        "share": 0.000236,
-        "yoy_change": -0.000103
-      }
-    ],
-    "WEIMARANER": [
-      {
-        "year": 2023,
-        "count": 69,
-        "share": 0.001553,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 69,
-        "share": 0.001557,
-        "yoy_change": 4e-06
-      },
-      {
-        "year": 2025,
-        "count": 68,
-        "share": 0.001439,
-        "yoy_change": -0.000118
-      },
-      {
-        "year": 2026,
-        "count": 61,
-        "share": 0.001306,
-        "yoy_change": -0.000133
-      }
-    ],
-    "REDBONE HOUND": [
-      {
-        "year": 2023,
-        "count": 20,
-        "share": 0.00045,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 18,
-        "share": 0.000406,
-        "yoy_change": -4.4e-05
-      },
-      {
-        "year": 2025,
-        "count": 20,
-        "share": 0.000423,
-        "yoy_change": 1.7e-05
-      },
-      {
-        "year": 2026,
-        "count": 11,
-        "share": 0.000236,
-        "yoy_change": -0.000187
-      }
-    ],
     "WELSH CORGI CAR": [
       {
         "year": 2023,
@@ -2964,160 +2860,56 @@
         "yoy_change": -1.8e-05
       }
     ],
-    "GREYHOUND": [
+    "REDBONE HOUND": [
       {
         "year": 2023,
-        "count": 107,
-        "share": 0.002409,
+        "count": 20,
+        "share": 0.00045,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 91,
-        "share": 0.002054,
-        "yoy_change": -0.000355
-      },
-      {
-        "year": 2025,
-        "count": 100,
-        "share": 0.002117,
-        "yoy_change": 6.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 82,
-        "share": 0.001756,
-        "yoy_change": -0.000361
-      }
-    ],
-    "SEALYHAM TERR": [
-      {
-        "year": 2023,
-        "count": 3,
-        "share": 6.8e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 5,
-        "share": 0.000113,
-        "yoy_change": 4.5e-05
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -7.1e-05
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 2.2e-05
-      }
-    ],
-    "MUNSTERLANDER": [
-      {
-        "year": 2023,
-        "count": 26,
-        "share": 0.000585,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 23,
-        "share": 0.000519,
-        "yoy_change": -6.6e-05
-      },
-      {
-        "year": 2025,
-        "count": 26,
-        "share": 0.00055,
-        "yoy_change": 3.1e-05
-      },
-      {
-        "year": 2026,
-        "count": 24,
-        "share": 0.000514,
-        "yoy_change": -3.6e-05
-      }
-    ],
-    "ENG FOXHOUND": [
-      {
-        "year": 2023,
-        "count": 12,
-        "share": 0.00027,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 9,
-        "share": 0.000203,
-        "yoy_change": -6.7e-05
-      },
-      {
-        "year": 2025,
-        "count": 11,
-        "share": 0.000233,
-        "yoy_change": 3e-05
-      },
-      {
-        "year": 2026,
-        "count": 7,
-        "share": 0.00015,
-        "yoy_change": -8.3e-05
-      }
-    ],
-    "LAKELAND TERR": [
-      {
-        "year": 2023,
-        "count": 14,
-        "share": 0.000315,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 12,
-        "share": 0.000271,
+        "count": 18,
+        "share": 0.000406,
         "yoy_change": -4.4e-05
       },
       {
         "year": 2025,
-        "count": 14,
-        "share": 0.000296,
-        "yoy_change": 2.5e-05
+        "count": 20,
+        "share": 0.000423,
+        "yoy_change": 1.7e-05
       },
       {
         "year": 2026,
-        "count": 9,
-        "share": 0.000193,
-        "yoy_change": -0.000103
+        "count": 11,
+        "share": 0.000236,
+        "yoy_change": -0.000187
       }
     ],
-    "ENG SETTER": [
+    "WEIMARANER": [
       {
         "year": 2023,
-        "count": 43,
-        "share": 0.000968,
+        "count": 69,
+        "share": 0.001553,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 42,
-        "share": 0.000948,
-        "yoy_change": -2e-05
+        "count": 69,
+        "share": 0.001557,
+        "yoy_change": 4e-06
       },
       {
         "year": 2025,
-        "count": 44,
-        "share": 0.000931,
-        "yoy_change": -1.7e-05
+        "count": 68,
+        "share": 0.001439,
+        "yoy_change": -0.000118
       },
       {
         "year": 2026,
-        "count": 34,
-        "share": 0.000728,
-        "yoy_change": -0.000203
+        "count": 61,
+        "share": 0.001306,
+        "yoy_change": -0.000133
       }
     ],
     "BERNESE MTN DOG": [
@@ -3146,6 +2938,58 @@
         "yoy_change": -0.001591
       }
     ],
+    "POINTER": [
+      {
+        "year": 2023,
+        "count": 57,
+        "share": 0.001283,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 72,
+        "share": 0.001625,
+        "yoy_change": 0.000342
+      },
+      {
+        "year": 2025,
+        "count": 83,
+        "share": 0.001757,
+        "yoy_change": 0.000132
+      },
+      {
+        "year": 2026,
+        "count": 76,
+        "share": 0.001627,
+        "yoy_change": -0.00013
+      }
+    ],
+    "AMER FOXHOUND": [
+      {
+        "year": 2023,
+        "count": 23,
+        "share": 0.000518,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 20,
+        "share": 0.000451,
+        "yoy_change": -6.7e-05
+      },
+      {
+        "year": 2025,
+        "count": 16,
+        "share": 0.000339,
+        "yoy_change": -0.000112
+      },
+      {
+        "year": 2026,
+        "count": 11,
+        "share": 0.000236,
+        "yoy_change": -0.000103
+      }
+    ],
     "DACHSHUND MIN": [
       {
         "year": 2023,
@@ -3170,32 +3014,6 @@
         "count": 336,
         "share": 0.007194,
         "yoy_change": 0.00059
-      }
-    ],
-    "FOX TERR SMOOTH": [
-      {
-        "year": 2023,
-        "count": 16,
-        "share": 0.00036,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 21,
-        "share": 0.000474,
-        "yoy_change": 0.000114
-      },
-      {
-        "year": 2025,
-        "count": 28,
-        "share": 0.000593,
-        "yoy_change": 0.000119
-      },
-      {
-        "year": 2026,
-        "count": 31,
-        "share": 0.000664,
-        "yoy_change": 7.1e-05
       }
     ],
     "DALMATIAN": [
@@ -3224,56 +3042,82 @@
         "yoy_change": -0.000224
       }
     ],
-    "COLLIE ROUGH": [
+    "FOX TERR SMOOTH": [
       {
         "year": 2023,
-        "count": 111,
-        "share": 0.002499,
+        "count": 16,
+        "share": 0.00036,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 101,
-        "share": 0.00228,
-        "yoy_change": -0.000219
+        "count": 21,
+        "share": 0.000474,
+        "yoy_change": 0.000114
       },
       {
         "year": 2025,
-        "count": 103,
-        "share": 0.00218,
-        "yoy_change": -0.0001
+        "count": 28,
+        "share": 0.000593,
+        "yoy_change": 0.000119
       },
       {
         "year": 2026,
-        "count": 88,
-        "share": 0.001884,
-        "yoy_change": -0.000296
+        "count": 31,
+        "share": 0.000664,
+        "yoy_change": 7.1e-05
       }
     ],
-    "ICELND SHEEPDOG": [
+    "ENG SETTER": [
       {
         "year": 2023,
-        "count": 6,
-        "share": 0.000135,
+        "count": 43,
+        "share": 0.000968,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 5,
-        "share": 0.000113,
-        "yoy_change": -2.2e-05
+        "count": 42,
+        "share": 0.000948,
+        "yoy_change": -2e-05
       },
       {
         "year": 2025,
-        "count": 4,
-        "share": 8.5e-05,
-        "yoy_change": -2.8e-05
+        "count": 44,
+        "share": 0.000931,
+        "yoy_change": -1.7e-05
       },
       {
         "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": 2.2e-05
+        "count": 34,
+        "share": 0.000728,
+        "yoy_change": -0.000203
+      }
+    ],
+    "BELG SHEEPDOG": [
+      {
+        "year": 2023,
+        "count": 7,
+        "share": 0.000158,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 13,
+        "share": 0.000293,
+        "yoy_change": 0.000135
+      },
+      {
+        "year": 2025,
+        "count": 21,
+        "share": 0.000445,
+        "yoy_change": 0.000152
+      },
+      {
+        "year": 2026,
+        "count": 19,
+        "share": 0.000407,
+        "yoy_change": -3.8e-05
       }
     ],
     "GBGV": [
@@ -3380,30 +3224,56 @@
         "yoy_change": -0.000149
       }
     ],
-    "BELG SHEEPDOG": [
+    "COLLIE ROUGH": [
       {
         "year": 2023,
-        "count": 7,
-        "share": 0.000158,
+        "count": 111,
+        "share": 0.002499,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 13,
-        "share": 0.000293,
-        "yoy_change": 0.000135
+        "count": 101,
+        "share": 0.00228,
+        "yoy_change": -0.000219
       },
       {
         "year": 2025,
-        "count": 21,
-        "share": 0.000445,
-        "yoy_change": 0.000152
+        "count": 103,
+        "share": 0.00218,
+        "yoy_change": -0.0001
       },
       {
         "year": 2026,
-        "count": 19,
-        "share": 0.000407,
-        "yoy_change": -3.8e-05
+        "count": 88,
+        "share": 0.001884,
+        "yoy_change": -0.000296
+      }
+    ],
+    "ICELND SHEEPDOG": [
+      {
+        "year": 2023,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 5,
+        "share": 0.000113,
+        "yoy_change": -2.2e-05
+      },
+      {
+        "year": 2025,
+        "count": 4,
+        "share": 8.5e-05,
+        "yoy_change": -2.8e-05
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": 2.2e-05
       }
     ],
     "SPANIEL": [
@@ -3414,30 +3284,134 @@
         "yoy_change": null
       }
     ],
-    "SCHIPPERKE": [
+    "LAKELAND TERR": [
       {
         "year": 2023,
+        "count": 14,
+        "share": 0.000315,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 12,
+        "share": 0.000271,
+        "yoy_change": -4.4e-05
+      },
+      {
+        "year": 2025,
+        "count": 14,
+        "share": 0.000296,
+        "yoy_change": 2.5e-05
+      },
+      {
+        "year": 2026,
+        "count": 9,
+        "share": 0.000193,
+        "yoy_change": -0.000103
+      }
+    ],
+    "ENG FOXHOUND": [
+      {
+        "year": 2023,
+        "count": 12,
+        "share": 0.00027,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 9,
+        "share": 0.000203,
+        "yoy_change": -6.7e-05
+      },
+      {
+        "year": 2025,
+        "count": 11,
+        "share": 0.000233,
+        "yoy_change": 3e-05
+      },
+      {
+        "year": 2026,
         "count": 7,
-        "share": 0.000158,
+        "share": 0.00015,
+        "yoy_change": -8.3e-05
+      }
+    ],
+    "MUNSTERLANDER": [
+      {
+        "year": 2023,
+        "count": 26,
+        "share": 0.000585,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 23,
+        "share": 0.000519,
+        "yoy_change": -6.6e-05
+      },
+      {
+        "year": 2025,
+        "count": 26,
+        "share": 0.00055,
+        "yoy_change": 3.1e-05
+      },
+      {
+        "year": 2026,
+        "count": 24,
+        "share": 0.000514,
+        "yoy_change": -3.6e-05
+      }
+    ],
+    "GREYHOUND": [
+      {
+        "year": 2023,
+        "count": 107,
+        "share": 0.002409,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 91,
+        "share": 0.002054,
+        "yoy_change": -0.000355
+      },
+      {
+        "year": 2025,
+        "count": 100,
+        "share": 0.002117,
+        "yoy_change": 6.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 82,
+        "share": 0.001756,
+        "yoy_change": -0.000361
+      }
+    ],
+    "SEALYHAM TERR": [
+      {
+        "year": 2023,
+        "count": 3,
+        "share": 6.8e-05,
         "yoy_change": null
       },
       {
         "year": 2024,
         "count": 5,
         "share": 0.000113,
-        "yoy_change": -4.5e-05
+        "yoy_change": 4.5e-05
       },
       {
         "year": 2025,
-        "count": 6,
-        "share": 0.000127,
-        "yoy_change": 1.4e-05
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": -7.1e-05
       },
       {
         "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": -2e-05
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 2.2e-05
       }
     ],
     "FLAT COAT RETR": [
@@ -3464,6 +3438,32 @@
         "count": 37,
         "share": 0.000792,
         "yoy_change": -0.000203
+      }
+    ],
+    "SCHIPPERKE": [
+      {
+        "year": 2023,
+        "count": 7,
+        "share": 0.000158,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 5,
+        "share": 0.000113,
+        "yoy_change": -4.5e-05
+      },
+      {
+        "year": 2025,
+        "count": 6,
+        "share": 0.000127,
+        "yoy_change": 1.4e-05
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": -2e-05
       }
     ],
     "IRISH WOLFHOUND": [
@@ -3516,32 +3516,6 @@
         "count": 33,
         "share": 0.000707,
         "yoy_change": -7.6e-05
-      }
-    ],
-    "AIREDALE TERR": [
-      {
-        "year": 2023,
-        "count": 71,
-        "share": 0.001598,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 61,
-        "share": 0.001377,
-        "yoy_change": -0.000221
-      },
-      {
-        "year": 2025,
-        "count": 68,
-        "share": 0.001439,
-        "yoy_change": 6.2e-05
-      },
-      {
-        "year": 2026,
-        "count": 2534,
-        "share": 0.054258,
-        "yoy_change": 0.052819
       }
     ],
     "PODENGO PEQUENO": [
@@ -3674,6 +3648,32 @@
         "yoy_change": -0.00012
       }
     ],
+    "AIREDALE TERR": [
+      {
+        "year": 2023,
+        "count": 71,
+        "share": 0.001598,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 61,
+        "share": 0.001377,
+        "yoy_change": -0.000221
+      },
+      {
+        "year": 2025,
+        "count": 68,
+        "share": 0.001439,
+        "yoy_change": 6.2e-05
+      },
+      {
+        "year": 2026,
+        "count": 2533,
+        "share": 0.054236,
+        "yoy_change": 0.052797
+      }
+    ],
     "LEONBERGER": [
       {
         "year": 2023,
@@ -3724,6 +3724,58 @@
         "count": 67,
         "share": 0.001435,
         "yoy_change": -2.6e-05
+      }
+    ],
+    "NEWFOUNDLAND": [
+      {
+        "year": 2023,
+        "count": 65,
+        "share": 0.001463,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 63,
+        "share": 0.001422,
+        "yoy_change": -4.1e-05
+      },
+      {
+        "year": 2025,
+        "count": 66,
+        "share": 0.001397,
+        "yoy_change": -2.5e-05
+      },
+      {
+        "year": 2026,
+        "count": 62,
+        "share": 0.001328,
+        "yoy_change": -6.9e-05
+      }
+    ],
+    "BULLMASTIFF": [
+      {
+        "year": 2023,
+        "count": 72,
+        "share": 0.001621,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 56,
+        "share": 0.001264,
+        "yoy_change": -0.000357
+      },
+      {
+        "year": 2025,
+        "count": 69,
+        "share": 0.001461,
+        "yoy_change": 0.000197
+      },
+      {
+        "year": 2026,
+        "count": 58,
+        "share": 0.001242,
+        "yoy_change": -0.000219
       }
     ],
     "LAGOTTO": [
@@ -3804,32 +3856,6 @@
         "yoy_change": -0.000126
       }
     ],
-    "BULLMASTIFF": [
-      {
-        "year": 2023,
-        "count": 72,
-        "share": 0.001621,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 56,
-        "share": 0.001264,
-        "yoy_change": -0.000357
-      },
-      {
-        "year": 2025,
-        "count": 69,
-        "share": 0.001461,
-        "yoy_change": 0.000197
-      },
-      {
-        "year": 2026,
-        "count": 58,
-        "share": 0.001242,
-        "yoy_change": -0.000219
-      }
-    ],
     "SHIH TZU MIX": [
       {
         "year": 2023,
@@ -3908,30 +3934,30 @@
         "yoy_change": -2.1e-05
       }
     ],
-    "BLUETICK HOUND": [
+    "GREAT DANE": [
       {
         "year": 2023,
-        "count": 15,
-        "share": 0.000338,
+        "count": 125,
+        "share": 0.002814,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 13,
-        "share": 0.000293,
-        "yoy_change": -4.5e-05
+        "count": 132,
+        "share": 0.002979,
+        "yoy_change": 0.000165
       },
       {
         "year": 2025,
-        "count": 18,
-        "share": 0.000381,
-        "yoy_change": 8.8e-05
+        "count": 127,
+        "share": 0.002688,
+        "yoy_change": -0.000291
       },
       {
         "year": 2026,
-        "count": 14,
-        "share": 0.0003,
-        "yoy_change": -8.1e-05
+        "count": 105,
+        "share": 0.002248,
+        "yoy_change": -0.00044
       }
     ],
     "SILKY TERRIER": [
@@ -3960,58 +3986,6 @@
         "yoy_change": 4.4e-05
       }
     ],
-    "GREAT DANE": [
-      {
-        "year": 2023,
-        "count": 125,
-        "share": 0.002814,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 132,
-        "share": 0.002979,
-        "yoy_change": 0.000165
-      },
-      {
-        "year": 2025,
-        "count": 127,
-        "share": 0.002688,
-        "yoy_change": -0.000291
-      },
-      {
-        "year": 2026,
-        "count": 105,
-        "share": 0.002248,
-        "yoy_change": -0.00044
-      }
-    ],
-    "NEWFOUNDLAND": [
-      {
-        "year": 2023,
-        "count": 65,
-        "share": 0.001463,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 63,
-        "share": 0.001422,
-        "yoy_change": -4.1e-05
-      },
-      {
-        "year": 2025,
-        "count": 66,
-        "share": 0.001397,
-        "yoy_change": -2.5e-05
-      },
-      {
-        "year": 2026,
-        "count": 62,
-        "share": 0.001328,
-        "yoy_change": -6.9e-05
-      }
-    ],
     "BOUV FLANDRES": [
       {
         "year": 2023,
@@ -4036,6 +4010,32 @@
         "count": 44,
         "share": 0.000942,
         "yoy_change": -7.4e-05
+      }
+    ],
+    "BLUETICK HOUND": [
+      {
+        "year": 2023,
+        "count": 15,
+        "share": 0.000338,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 13,
+        "share": 0.000293,
+        "yoy_change": -4.5e-05
+      },
+      {
+        "year": 2025,
+        "count": 18,
+        "share": 0.000381,
+        "yoy_change": 8.8e-05
+      },
+      {
+        "year": 2026,
+        "count": 14,
+        "share": 0.0003,
+        "yoy_change": -8.1e-05
       }
     ],
     "LOWCHEN": [
@@ -4272,32 +4272,6 @@
         "yoy_change": 4.6e-05
       }
     ],
-    "KEESHOND": [
-      {
-        "year": 2023,
-        "count": 18,
-        "share": 0.000405,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 22,
-        "share": 0.000497,
-        "yoy_change": 9.2e-05
-      },
-      {
-        "year": 2025,
-        "count": 19,
-        "share": 0.000402,
-        "yoy_change": -9.5e-05
-      },
-      {
-        "year": 2026,
-        "count": 20,
-        "share": 0.000428,
-        "yoy_change": 2.6e-05
-      }
-    ],
     "SALUKI": [
       {
         "year": 2023,
@@ -4348,58 +4322,6 @@
         "count": 7,
         "share": 0.00015,
         "yoy_change": -1.9e-05
-      }
-    ],
-    "BEDLINGTON TERR": [
-      {
-        "year": 2023,
-        "count": 11,
-        "share": 0.000248,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 14,
-        "share": 0.000316,
-        "yoy_change": 6.8e-05
-      },
-      {
-        "year": 2025,
-        "count": 20,
-        "share": 0.000423,
-        "yoy_change": 0.000107
-      },
-      {
-        "year": 2026,
-        "count": 16,
-        "share": 0.000343,
-        "yoy_change": -8e-05
-      }
-    ],
-    "BARBET": [
-      {
-        "year": 2023,
-        "count": 11,
-        "share": 0.000248,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 14,
-        "share": 0.000316,
-        "yoy_change": 6.8e-05
-      },
-      {
-        "year": 2025,
-        "count": 16,
-        "share": 0.000339,
-        "yoy_change": 2.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 15,
-        "share": 0.000321,
-        "yoy_change": -1.8e-05
       }
     ],
     "LANDSEER": [
@@ -4454,6 +4376,110 @@
         "yoy_change": -0.000104
       }
     ],
+    "KEESHOND": [
+      {
+        "year": 2023,
+        "count": 18,
+        "share": 0.000405,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 22,
+        "share": 0.000497,
+        "yoy_change": 9.2e-05
+      },
+      {
+        "year": 2025,
+        "count": 19,
+        "share": 0.000402,
+        "yoy_change": -9.5e-05
+      },
+      {
+        "year": 2026,
+        "count": 20,
+        "share": 0.000428,
+        "yoy_change": 2.6e-05
+      }
+    ],
+    "BEDLINGTON TERR": [
+      {
+        "year": 2023,
+        "count": 11,
+        "share": 0.000248,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 14,
+        "share": 0.000316,
+        "yoy_change": 6.8e-05
+      },
+      {
+        "year": 2025,
+        "count": 20,
+        "share": 0.000423,
+        "yoy_change": 0.000107
+      },
+      {
+        "year": 2026,
+        "count": 16,
+        "share": 0.000343,
+        "yoy_change": -8e-05
+      }
+    ],
+    "DOGO ARGENTINO": [
+      {
+        "year": 2023,
+        "count": 52,
+        "share": 0.001171,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 67,
+        "share": 0.001512,
+        "yoy_change": 0.000341
+      },
+      {
+        "year": 2025,
+        "count": 64,
+        "share": 0.001355,
+        "yoy_change": -0.000157
+      },
+      {
+        "year": 2026,
+        "count": 54,
+        "share": 0.001156,
+        "yoy_change": -0.000199
+      }
+    ],
+    "BARBET": [
+      {
+        "year": 2023,
+        "count": 11,
+        "share": 0.000248,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 14,
+        "share": 0.000316,
+        "yoy_change": 6.8e-05
+      },
+      {
+        "year": 2025,
+        "count": 16,
+        "share": 0.000339,
+        "yoy_change": 2.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 15,
+        "share": 0.000321,
+        "yoy_change": -1.8e-05
+      }
+    ],
     "ALASK KLEE KAI": [
       {
         "year": 2023,
@@ -4504,58 +4530,6 @@
         "count": 1,
         "share": 2.1e-05,
         "yoy_change": -2.1e-05
-      }
-    ],
-    "NORW ELKHOUND": [
-      {
-        "year": 2023,
-        "count": 17,
-        "share": 0.000383,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 18,
-        "share": 0.000406,
-        "yoy_change": 2.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 22,
-        "share": 0.000466,
-        "yoy_change": 6e-05
-      },
-      {
-        "year": 2026,
-        "count": 17,
-        "share": 0.000364,
-        "yoy_change": -0.000102
-      }
-    ],
-    "DOGO ARGENTINO": [
-      {
-        "year": 2023,
-        "count": 52,
-        "share": 0.001171,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 67,
-        "share": 0.001512,
-        "yoy_change": 0.000341
-      },
-      {
-        "year": 2025,
-        "count": 64,
-        "share": 0.001355,
-        "yoy_change": -0.000157
-      },
-      {
-        "year": 2026,
-        "count": 54,
-        "share": 0.001156,
-        "yoy_change": -0.000199
       }
     ],
     "BERNESE HOUND": [
@@ -4610,110 +4584,6 @@
         "yoy_change": 1e-06
       }
     ],
-    "PICARDY SHEEPDOG": [
-      {
-        "year": 2023,
-        "count": 6,
-        "share": 0.000135,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": -4.5e-05
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -4.8e-05
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": 1e-06
-      }
-    ],
-    "PLOTT HOUND": [
-      {
-        "year": 2023,
-        "count": 26,
-        "share": 0.000585,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 24,
-        "share": 0.000542,
-        "yoy_change": -4.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 31,
-        "share": 0.000656,
-        "yoy_change": 0.000114
-      },
-      {
-        "year": 2026,
-        "count": 28,
-        "share": 0.0006,
-        "yoy_change": -5.6e-05
-      }
-    ],
-    "KUVASZ": [
-      {
-        "year": 2023,
-        "count": 6,
-        "share": 0.000135,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 7,
-        "share": 0.000158,
-        "yoy_change": 2.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 7,
-        "share": 0.000148,
-        "yoy_change": -1e-05
-      },
-      {
-        "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": -4.1e-05
-      }
-    ],
-    "CHESA BAY RETR": [
-      {
-        "year": 2023,
-        "count": 24,
-        "share": 0.00054,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 24,
-        "share": 0.000542,
-        "yoy_change": 2e-06
-      },
-      {
-        "year": 2025,
-        "count": 26,
-        "share": 0.00055,
-        "yoy_change": 8e-06
-      },
-      {
-        "year": 2026,
-        "count": 18,
-        "share": 0.000385,
-        "yoy_change": -0.000165
-      }
-    ],
     "BRIARD": [
       {
         "year": 2023,
@@ -4740,12 +4610,82 @@
         "yoy_change": -6.2e-05
       }
     ],
-    "TAHLTAN BEAR DO": [
+    "PICARDY SHEEPDOG": [
+      {
+        "year": 2023,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": null
+      },
       {
         "year": 2024,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": -4.5e-05
+      },
+      {
+        "year": 2025,
         "count": 2,
-        "share": 4.5e-05,
+        "share": 4.2e-05,
+        "yoy_change": -4.8e-05
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": 1e-06
+      }
+    ],
+    "NORW ELKHOUND": [
+      {
+        "year": 2023,
+        "count": 17,
+        "share": 0.000383,
         "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 18,
+        "share": 0.000406,
+        "yoy_change": 2.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 22,
+        "share": 0.000466,
+        "yoy_change": 6e-05
+      },
+      {
+        "year": 2026,
+        "count": 17,
+        "share": 0.000364,
+        "yoy_change": -0.000102
+      }
+    ],
+    "KUVASZ": [
+      {
+        "year": 2023,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 7,
+        "share": 0.000158,
+        "yoy_change": 2.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 7,
+        "share": 0.000148,
+        "yoy_change": -1e-05
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": -4.1e-05
       }
     ],
     "ST BERNARD RGH": [
@@ -4798,6 +4738,66 @@
         "count": 6,
         "share": 0.000128,
         "yoy_change": -2e-05
+      }
+    ],
+    "PLOTT HOUND": [
+      {
+        "year": 2023,
+        "count": 26,
+        "share": 0.000585,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 24,
+        "share": 0.000542,
+        "yoy_change": -4.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 31,
+        "share": 0.000656,
+        "yoy_change": 0.000114
+      },
+      {
+        "year": 2026,
+        "count": 28,
+        "share": 0.0006,
+        "yoy_change": -5.6e-05
+      }
+    ],
+    "CHESA BAY RETR": [
+      {
+        "year": 2023,
+        "count": 24,
+        "share": 0.00054,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 24,
+        "share": 0.000542,
+        "yoy_change": 2e-06
+      },
+      {
+        "year": 2025,
+        "count": 26,
+        "share": 0.00055,
+        "yoy_change": 8e-06
+      },
+      {
+        "year": 2026,
+        "count": 18,
+        "share": 0.000385,
+        "yoy_change": -0.000165
+      }
+    ],
+    "TAHLTAN BEAR DO": [
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
       }
     ],
     "GERMAN PINSCHER": [
@@ -4924,6 +4924,32 @@
         "yoy_change": -0.000161
       }
     ],
+    "CHIHUAHUA": [
+      {
+        "year": 2023,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": -4.5e-05
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": -3e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2.1e-05
+      }
+    ],
     "SPAN WATER DOG": [
       {
         "year": 2023,
@@ -5002,32 +5028,6 @@
         "yoy_change": -0.000259
       }
     ],
-    "CHIHUAHUA": [
-      {
-        "year": 2023,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": -4.5e-05
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -3e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2.1e-05
-      }
-    ],
     "QUEENSLAND HEEL": [
       {
         "year": 2023,
@@ -5078,32 +5078,6 @@
         "count": 4,
         "share": 8.6e-05,
         "yoy_change": 2.2e-05
-      }
-    ],
-    "GR SWISS MTN": [
-      {
-        "year": 2023,
-        "count": 13,
-        "share": 0.000293,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 12,
-        "share": 0.000271,
-        "yoy_change": -2.2e-05
-      },
-      {
-        "year": 2025,
-        "count": 13,
-        "share": 0.000275,
-        "yoy_change": 4e-06
-      },
-      {
-        "year": 2026,
-        "count": 16,
-        "share": 0.000343,
-        "yoy_change": 6.8e-05
       }
     ],
     "AMER WATER SPAN": [
@@ -5210,6 +5184,32 @@
         "yoy_change": 4.4e-05
       }
     ],
+    "GR SWISS MTN": [
+      {
+        "year": 2023,
+        "count": 13,
+        "share": 0.000293,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 12,
+        "share": 0.000271,
+        "yoy_change": -2.2e-05
+      },
+      {
+        "year": 2025,
+        "count": 13,
+        "share": 0.000275,
+        "yoy_change": 4e-06
+      },
+      {
+        "year": 2026,
+        "count": 16,
+        "share": 0.000343,
+        "yoy_change": 6.8e-05
+      }
+    ],
     "ENG SHEPHERD": [
       {
         "year": 2023,
@@ -5288,6 +5288,58 @@
         "yoy_change": 4.5e-05
       }
     ],
+    "ANATOLIAN SHEPHERD": [
+      {
+        "year": 2023,
+        "count": 36,
+        "share": 0.00081,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 23,
+        "share": 0.000519,
+        "yoy_change": -0.000291
+      },
+      {
+        "year": 2025,
+        "count": 29,
+        "share": 0.000614,
+        "yoy_change": 9.5e-05
+      },
+      {
+        "year": 2026,
+        "count": 29,
+        "share": 0.000621,
+        "yoy_change": 7e-06
+      }
+    ],
+    "UNKNOWN": [
+      {
+        "year": 2023,
+        "count": 280,
+        "share": 0.006303,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 617,
+        "share": 0.013927,
+        "yoy_change": 0.007624
+      },
+      {
+        "year": 2025,
+        "count": 1068,
+        "share": 0.022607,
+        "yoy_change": 0.00868
+      },
+      {
+        "year": 2026,
+        "count": 1036,
+        "share": 0.022183,
+        "yoy_change": -0.000424
+      }
+    ],
     "SKYE TERRIER": [
       {
         "year": 2023,
@@ -5338,78 +5390,6 @@
         "count": 11,
         "share": 0.000236,
         "yoy_change": -6e-05
-      }
-    ],
-    "UNKNOWN": [
-      {
-        "year": 2023,
-        "count": 280,
-        "share": 0.006303,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 617,
-        "share": 0.013927,
-        "yoy_change": 0.007624
-      },
-      {
-        "year": 2025,
-        "count": 1068,
-        "share": 0.022607,
-        "yoy_change": 0.00868
-      },
-      {
-        "year": 2026,
-        "count": 1036,
-        "share": 0.022183,
-        "yoy_change": -0.000424
-      }
-    ],
-    "ANATOLIAN SHEPHERD": [
-      {
-        "year": 2023,
-        "count": 36,
-        "share": 0.00081,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 23,
-        "share": 0.000519,
-        "yoy_change": -0.000291
-      },
-      {
-        "year": 2025,
-        "count": 29,
-        "share": 0.000614,
-        "yoy_change": 9.5e-05
-      },
-      {
-        "year": 2026,
-        "count": 29,
-        "share": 0.000621,
-        "yoy_change": 7e-06
-      }
-    ],
-    "TERRIER X": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
       }
     ],
     "BOYKIN SPAN": [
@@ -5490,38 +5470,24 @@
         "yoy_change": -1.5e-05
       }
     ],
-    "TERRIER MIX": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
+    "TERRIER X": [
       {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": 0.0
+        "yoy_change": null
       },
       {
         "year": 2025,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 4.1e-05
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
       },
       {
         "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "PODENGO": [
-      {
-        "year": 2023,
         "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
+        "share": 2.1e-05,
+        "yoy_change": 0.0
       }
     ],
     "RUSSIAN TOY TER": [
@@ -5548,6 +5514,40 @@
         "count": 2,
         "share": 4.3e-05,
         "yoy_change": 2.2e-05
+      }
+    ],
+    "PODENGO": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "TERRIER MIX": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 4.1e-05
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 0.0
       }
     ],
     "SWED VALLHUND": [
@@ -5680,32 +5680,6 @@
         "yoy_change": -1.9e-05
       }
     ],
-    "KOREAN JINDO": [
-      {
-        "year": 2023,
-        "count": 10,
-        "share": 0.000225,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 9,
-        "share": 0.000203,
-        "yoy_change": -2.2e-05
-      },
-      {
-        "year": 2025,
-        "count": 16,
-        "share": 0.000339,
-        "yoy_change": 0.000136
-      },
-      {
-        "year": 2026,
-        "count": 17,
-        "share": 0.000364,
-        "yoy_change": 2.5e-05
-      }
-    ],
     "SCOT DEERHOUND": [
       {
         "year": 2023,
@@ -5730,6 +5704,32 @@
         "count": 8,
         "share": 0.000171,
         "yoy_change": 2.3e-05
+      }
+    ],
+    "KOREAN JINDO": [
+      {
+        "year": 2023,
+        "count": 10,
+        "share": 0.000225,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 9,
+        "share": 0.000203,
+        "yoy_change": -2.2e-05
+      },
+      {
+        "year": 2025,
+        "count": 16,
+        "share": 0.000339,
+        "yoy_change": 0.000136
+      },
+      {
+        "year": 2026,
+        "count": 17,
+        "share": 0.000364,
+        "yoy_change": 2.5e-05
       }
     ],
     "BOERBOEL": [
@@ -5914,32 +5914,6 @@
         "yoy_change": -0.000246
       }
     ],
-    "AMERICAN BULLY": [
-      {
-        "year": 2023,
-        "count": 32,
-        "share": 0.00072,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 153,
-        "share": 0.003453,
-        "yoy_change": 0.002733
-      },
-      {
-        "year": 2025,
-        "count": 223,
-        "share": 0.00472,
-        "yoy_change": 0.001267
-      },
-      {
-        "year": 2026,
-        "count": 160,
-        "share": 0.003426,
-        "yoy_change": -0.001294
-      }
-    ],
     "BORZOI": [
       {
         "year": 2023,
@@ -5964,118 +5938,6 @@
         "count": 7,
         "share": 0.00015,
         "yoy_change": 2.3e-05
-      }
-    ],
-    "KOOIKERHONJE": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "POTCAKE": [
-      {
-        "year": 2023,
-        "count": 28,
-        "share": 0.00063,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 22,
-        "share": 0.000497,
-        "yoy_change": -0.000133
-      },
-      {
-        "year": 2025,
-        "count": 31,
-        "share": 0.000656,
-        "yoy_change": 0.000159
-      },
-      {
-        "year": 2026,
-        "count": 28,
-        "share": 0.0006,
-        "yoy_change": -5.6e-05
-      }
-    ],
-    "ROUGH COLLIE": [
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": null
-      }
-    ],
-    "GOLDENDOODLE": [
-      {
-        "year": 2023,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 6,
-        "share": 0.000135,
-        "yoy_change": 4.5e-05
-      },
-      {
-        "year": 2025,
-        "count": 5,
-        "share": 0.000106,
-        "yoy_change": -2.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 7,
-        "share": 0.00015,
-        "yoy_change": 4.4e-05
-      }
-    ],
-    "BERNEDOODLE": [
-      {
-        "year": 2023,
-        "count": 7,
-        "share": 0.000158,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 6,
-        "share": 0.000135,
-        "yoy_change": -2.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 12,
-        "share": 0.000254,
-        "yoy_change": 0.000119
-      },
-      {
-        "year": 2026,
-        "count": 9,
-        "share": 0.000193,
-        "yoy_change": -6.1e-05
       }
     ],
     "PYREN SHEPHERD": [
@@ -6104,6 +5966,118 @@
         "yoy_change": -6.2e-05
       }
     ],
+    "AMERICAN BULLY": [
+      {
+        "year": 2023,
+        "count": 32,
+        "share": 0.00072,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 153,
+        "share": 0.003453,
+        "yoy_change": 0.002733
+      },
+      {
+        "year": 2025,
+        "count": 223,
+        "share": 0.00472,
+        "yoy_change": 0.001267
+      },
+      {
+        "year": 2026,
+        "count": 160,
+        "share": 0.003426,
+        "yoy_change": -0.001294
+      }
+    ],
+    "GOLDENDOODLE": [
+      {
+        "year": 2023,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": 4.5e-05
+      },
+      {
+        "year": 2025,
+        "count": 5,
+        "share": 0.000106,
+        "yoy_change": -2.9e-05
+      },
+      {
+        "year": 2026,
+        "count": 7,
+        "share": 0.00015,
+        "yoy_change": 4.4e-05
+      }
+    ],
+    "POTCAKE": [
+      {
+        "year": 2023,
+        "count": 28,
+        "share": 0.00063,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 22,
+        "share": 0.000497,
+        "yoy_change": -0.000133
+      },
+      {
+        "year": 2025,
+        "count": 31,
+        "share": 0.000656,
+        "yoy_change": 0.000159
+      },
+      {
+        "year": 2026,
+        "count": 28,
+        "share": 0.0006,
+        "yoy_change": -5.6e-05
+      }
+    ],
+    "BLUE LACY": [
+      {
+        "year": 2023,
+        "count": 3,
+        "share": 6.8e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 3,
+        "share": 6.8e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": -2.6e-05
+      },
+      {
+        "year": 2026,
+        "count": 4,
+        "share": 8.6e-05,
+        "yoy_change": 4.4e-05
+      }
+    ],
+    "ROUGH COLLIE": [
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      }
+    ],
     "AMERICAN COCKER": [
       {
         "year": 2023,
@@ -6130,18 +6104,18 @@
         "yoy_change": -4.2e-05
       }
     ],
-    "TOSA": [
+    "KOOIKERHONJE": [
       {
         "year": 2023,
-        "count": 2,
-        "share": 4.5e-05,
+        "count": 1,
+        "share": 2.3e-05,
         "yoy_change": null
       },
       {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": -2.2e-05
+        "yoy_change": 0.0
       },
       {
         "year": 2025,
@@ -6154,6 +6128,124 @@
         "count": 1,
         "share": 2.1e-05,
         "yoy_change": 0.0
+      }
+    ],
+    "BERNEDOODLE": [
+      {
+        "year": 2023,
+        "count": 7,
+        "share": 0.000158,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 6,
+        "share": 0.000135,
+        "yoy_change": -2.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 12,
+        "share": 0.000254,
+        "yoy_change": 0.000119
+      },
+      {
+        "year": 2026,
+        "count": 9,
+        "share": 0.000193,
+        "yoy_change": -6.1e-05
+      }
+    ],
+    "SCHAPENDOES": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "MALTESE MIX": [
+      {
+        "year": 2023,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": -3e-06
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 2.2e-05
+      }
+    ],
+    "CLUMBER SPAN": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "PORTUGUESE CATTLE DOG": [
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": -3e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2.1e-05
       }
     ],
     "SLOVENSKY KOPOV": [
@@ -6182,52 +6274,6 @@
         "yoy_change": 0.0
       }
     ],
-    "BEAUCERON": [
-      {
-        "year": 2023,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 3,
-        "share": 6.8e-05,
-        "yoy_change": 2.3e-05
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -4.7e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "CIRNECO": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": 1.9e-05
-      }
-    ],
     "SILKEN WINDHOUN": [
       {
         "year": 2023,
@@ -6254,38 +6300,38 @@
         "yoy_change": -2.1e-05
       }
     ],
-    "XOLOITZCUINTLE": [
+    "GLEN OF IMAAL": [
+      {
+        "year": 2023,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "share": 9e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 5,
+        "share": 0.000106,
+        "yoy_change": 1.6e-05
+      },
+      {
+        "year": 2026,
+        "count": 5,
+        "share": 0.000107,
+        "yoy_change": 1e-06
+      }
+    ],
+    "BOLONKA ZWETNA": [
       {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
         "yoy_change": null
-      }
-    ],
-    "BLUE LACY": [
-      {
-        "year": 2023,
-        "count": 3,
-        "share": 6.8e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 3,
-        "share": 6.8e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -2.6e-05
-      },
-      {
-        "year": 2026,
-        "count": 4,
-        "share": 8.6e-05,
-        "yoy_change": 4.4e-05
       }
     ],
     "BARBET- FRENCH": [
@@ -6366,7 +6412,33 @@
         "yoy_change": 4.3e-05
       }
     ],
-    "SCHAPENDOES": [
+    "BEAUCERON": [
+      {
+        "year": 2023,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 3,
+        "share": 6.8e-05,
+        "yoy_change": 2.3e-05
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -4.7e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "CIRNECO": [
       {
         "year": 2023,
         "count": 1,
@@ -6381,15 +6453,9 @@
       },
       {
         "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": 1.9e-05
       }
     ],
     "PUMI": [
@@ -6418,7 +6484,7 @@
         "yoy_change": 0.0
       }
     ],
-    "MALTESE MIX": [
+    "TOSA": [
       {
         "year": 2023,
         "count": 2,
@@ -6426,30 +6492,10 @@
         "yoy_change": null
       },
       {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -3e-06
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 2.2e-05
-      }
-    ],
-    "CLUMBER SPAN": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": 0.0
+        "yoy_change": -2.2e-05
       },
       {
         "year": 2025,
@@ -6478,7 +6524,7 @@
         "yoy_change": 0.0
       }
     ],
-    "PORTUGUESE CATTLE DOG": [
+    "BIEWER TERRIER": [
       {
         "year": 2024,
         "count": 2,
@@ -6487,44 +6533,26 @@
       },
       {
         "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": -3e-06
+        "count": 4,
+        "share": 8.5e-05,
+        "yoy_change": 4e-05
       },
       {
         "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2.1e-05
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": -4.2e-05
       }
     ],
-    "GLEN OF IMAAL": [
-      {
-        "year": 2023,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": null
-      },
+    "BERGER BLANC SU": [
       {
         "year": 2024,
-        "count": 4,
-        "share": 9e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 5,
-        "share": 0.000106,
-        "yoy_change": 1.6e-05
-      },
-      {
-        "year": 2026,
-        "count": 5,
-        "share": 0.000107,
-        "yoy_change": 1e-06
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
       }
     ],
-    "BOLONKA ZWETNA": [
+    "XOLOITZCUINTLE": [
       {
         "year": 2024,
         "count": 1,
@@ -6552,7 +6580,69 @@
         "yoy_change": -2e-06
       }
     ],
-    "TAMASKAN": [
+    "DOMESTIC LH": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "RUSSIAN SPITZ": [
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
+      }
+    ],
+    "BELDI": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "ARABIAN CUNUCU": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
+      }
+    ],
+    "SIAMESE": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "BRITISH SH": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "DOMESTIC SH": [
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": null
+      }
+    ],
+    "BULLY": [
       {
         "year": 2023,
         "count": 1,
@@ -6561,9 +6651,29 @@
       },
       {
         "year": 2024,
+        "count": 2,
+        "share": 4.5e-05,
+        "yoy_change": 2.2e-05
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2.4e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "ITAL SPINONE": [
+      {
+        "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": 0.0
+        "yoy_change": null
       },
       {
         "year": 2025,
@@ -6578,24 +6688,100 @@
         "yoy_change": 0.0
       }
     ],
-    "BIEWER TERRIER": [
+    "SIAMESE MIX": [
       {
         "year": 2024,
-        "count": 2,
-        "share": 4.5e-05,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "MORKIE": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
         "yoy_change": null
       },
       {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
+      {
         "year": 2025,
-        "count": 4,
-        "share": 8.5e-05,
-        "yoy_change": 4e-05
+        "count": 5,
+        "share": 0.000106,
+        "yoy_change": 8.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": -4.2e-05
+      }
+    ],
+    "BEAGLE MIX": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
       },
       {
         "year": 2026,
         "count": 2,
         "share": 4.3e-05,
-        "yoy_change": -4.2e-05
+        "yoy_change": 2e-05
+      }
+    ],
+    "SCOTTISH FOLD": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "CHINOOK": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "CHIWEENIE": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": 1.9e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2.1e-05
       }
     ],
     "MOUNTAIN CUR": [
@@ -6618,18 +6804,20 @@
         "yoy_change": -2.1e-05
       }
     ],
-    "CAUCASIAN SHEPHERD": [
+    "BENGAL": [
       {
         "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
+        "count": 2,
+        "share": 4.5e-05,
         "yoy_change": null
-      },
+      }
+    ],
+    "JAVANESE": [
       {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": 0.0
+        "yoy_change": null
       },
       {
         "year": 2025,
@@ -6664,7 +6852,91 @@
         "yoy_change": 0.0
       }
     ],
-    "MORKIE": [
+    "GREEK SHEPHERD": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": 1.9e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2.1e-05
+      }
+    ],
+    "AMERICAN DIRUS": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      }
+    ],
+    "ROTTWEILER MIX": [
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 2.2e-05
+      }
+    ],
+    "AFRICANIS": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "PIT BULL MIX": [
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -4.3e-05
+      }
+    ],
+    "ENG TOY SPANIEL": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "CAUCASIAN SHEPHERD": [
       {
         "year": 2023,
         "count": 1,
@@ -6679,37 +6951,23 @@
       },
       {
         "year": 2025,
-        "count": 5,
-        "share": 0.000106,
-        "yoy_change": 8.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": -4.2e-05
-      }
-    ],
-    "RUSSIAN SPITZ": [
-      {
-        "year": 2024,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": null
-      }
-    ],
-    "ARABIAN CUNUCU": [
-      {
-        "year": 2024,
         "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
       },
       {
         "year": 2026,
         "count": 1,
         "share": 2.1e-05,
-        "yoy_change": -2e-06
+        "yoy_change": 0.0
+      }
+    ],
+    "KOOLIE": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
       }
     ],
     "POMSKY": [
@@ -6738,6 +6996,88 @@
         "yoy_change": 4.4e-05
       }
     ],
+    "JINDO MIX": [
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": 1e-06
+      }
+    ],
+    "TAMASKAN": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": -2e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "XL BULLY": [
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": 1e-06
+      }
+    ],
+    "FOX TERRIER (SM": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "CHIHUAHUA MIX": [
+      {
+        "year": 2025,
+        "count": 7,
+        "share": 0.000148,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 10,
+        "share": 0.000214,
+        "yoy_change": 6.6e-05
+      }
+    ],
     "AUSSIE BERNEDOO": [
       {
         "year": 2023,
@@ -6764,276 +7104,54 @@
         "yoy_change": 1e-06
       }
     ],
-    "SUSSEX SPAN": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "SHEEPADOODLE": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": 1.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": 1e-06
-      }
-    ],
-    "CHOW CHOW MIX": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "INDIAN": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": 0.0
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "BULLY": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": 2.2e-05
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2.4e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "BENGAL": [
-      {
-        "year": 2023,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": null
-      }
-    ],
-    "ITAL SPINONE": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "DOMESTIC SH": [
-      {
-        "year": 2024,
-        "count": 2,
-        "share": 4.5e-05,
-        "yoy_change": null
-      }
-    ],
-    "BERGER BLANC SU": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "DOMESTIC LH": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "SCOTTISH FOLD": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "CHINOOK": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "RAGDOLL MIX": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "CHIWEENIE": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": 1.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2.1e-05
-      }
-    ],
-    "BELDI": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "SPHYNX": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "JINDO MIX": [
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": 1e-06
-      }
-    ],
-    "CHIHUAHUA MIX": [
-      {
-        "year": 2025,
-        "count": 7,
-        "share": 0.000148,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 10,
-        "share": 0.000214,
-        "yoy_change": 6.6e-05
-      }
-    ],
     "AUSSIE POODLE": [
       {
         "year": 2025,
         "count": 1,
         "share": 2.1e-05,
         "yoy_change": null
+      }
+    ],
+    "MALTIPOO": [
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 4.2e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": 2.2e-05
+      }
+    ],
+    "BICHON POODLE X": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": 0.0
+      }
+    ],
+    "COCKAPOO": [
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 6.4e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 4,
+        "share": 8.6e-05,
+        "yoy_change": 2.2e-05
       }
     ],
     "YORKIE MALTESE": [
@@ -7094,28 +7212,24 @@
         "yoy_change": null
       }
     ],
-    "SIAMESE": [
+    "SHEEPADOODLE": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
       {
         "year": 2024,
         "count": 1,
         "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "BRITISH SH": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "XL BULLY": [
+        "yoy_change": 0.0
+      },
       {
         "year": 2025,
         "count": 2,
         "share": 4.2e-05,
-        "yoy_change": null
+        "yoy_change": 1.9e-05
       },
       {
         "year": 2026,
@@ -7152,57 +7266,39 @@
         "yoy_change": 0.0
       }
     ],
-    "COCKAPOO": [
+    "AMER STAFF MIX": [
       {
         "year": 2025,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      }
+    ],
+    "WESTIEPOO": [
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 2.1e-05,
+        "yoy_change": null
+      }
+    ],
+    "BASSET HOUND MI": [
+      {
+        "year": 2026,
         "count": 3,
         "share": 6.4e-05,
         "yoy_change": null
-      },
+      }
+    ],
+    "SHORKIE": [
       {
         "year": 2026,
-        "count": 4,
-        "share": 8.6e-05,
-        "yoy_change": 2.2e-05
+        "count": 2,
+        "share": 4.3e-05,
+        "yoy_change": null
       }
     ],
     "SCHNAUZER MIX": [
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": null
-      }
-    ],
-    "PIT BULL MIX": [
-      {
-        "year": 2025,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -4.3e-05
-      }
-    ],
-    "ROTTWEILER MIX": [
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 2.2e-05
-      }
-    ],
-    "AMER STAFF MIX": [
       {
         "year": 2025,
         "count": 1,
@@ -7232,26 +7328,24 @@
         "yoy_change": 0.0
       }
     ],
-    "MALTIPOO": [
+    "SUSSEX SPAN": [
       {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
         "yoy_change": null
       },
       {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": 2.2e-05
-      }
-    ],
-    "BICHON POODLE X": [
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
       {
         "year": 2025,
         "count": 1,
         "share": 2.1e-05,
-        "yoy_change": null
+        "yoy_change": -2e-06
       },
       {
         "year": 2026,
@@ -7260,12 +7354,24 @@
         "yoy_change": 0.0
       }
     ],
-    "ENG TOY SPANIEL": [
+    "INDIAN": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 2.3e-05,
+        "yoy_change": 0.0
+      },
       {
         "year": 2025,
         "count": 1,
         "share": 2.1e-05,
-        "yoy_change": null
+        "yoy_change": -2e-06
       },
       {
         "year": 2026,
@@ -7274,70 +7380,12 @@
         "yoy_change": 0.0
       }
     ],
-    "GREEK SHEPHERD": [
+    "CHOW CHOW MIX": [
       {
-        "year": 2024,
+        "year": 2023,
         "count": 1,
         "share": 2.3e-05,
         "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 4.2e-05,
-        "yoy_change": 1.9e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2.1e-05
-      }
-    ],
-    "SIAMESE MIX": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "WESTIEPOO": [
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": null
-      }
-    ],
-    "BASSET HOUND MI": [
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 6.4e-05,
-        "yoy_change": null
-      }
-    ],
-    "SHORKIE": [
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": null
-      }
-    ],
-    "BEAGLE MIX": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 4.3e-05,
-        "yoy_change": 2e-05
       }
     ],
     "POMERANIAN MIX": [
@@ -7356,20 +7404,6 @@
         "yoy_change": null
       }
     ],
-    "FOX TERRIER (SM": [
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
     "SMOOTH COLLIE": [
       {
         "year": 2026,
@@ -7378,53 +7412,19 @@
         "yoy_change": null
       }
     ],
-    "JAVANESE": [
+    "RAGDOLL MIX": [
       {
-        "year": 2024,
-        "count": 1,
-        "share": 2.3e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": -2e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "AMERICAN DIRUS": [
-      {
-        "year": 2024,
+        "year": 2023,
         "count": 1,
         "share": 2.3e-05,
         "yoy_change": null
       }
     ],
-    "AFRICANIS": [
+    "SPHYNX": [
       {
-        "year": 2025,
+        "year": 2023,
         "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 2.1e-05,
-        "yoy_change": 0.0
-      }
-    ],
-    "KOOLIE": [
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 2.1e-05,
+        "share": 2.3e-05,
         "yoy_change": null
       }
     ]
@@ -7482,32 +7482,6 @@
         "yoy_change": -0.023655
       }
     ],
-    "AMER SH": [
-      {
-        "year": 2023,
-        "count": 79,
-        "share": 0.004506,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 133,
-        "share": 0.00742,
-        "yoy_change": 0.002914
-      },
-      {
-        "year": 2025,
-        "count": 219,
-        "share": 0.010698,
-        "yoy_change": 0.003278
-      },
-      {
-        "year": 2026,
-        "count": 181,
-        "share": 0.008486,
-        "yoy_change": -0.002212
-      }
-    ],
     "DOMESTIC MH": [
       {
         "year": 2023,
@@ -7534,30 +7508,160 @@
         "yoy_change": -0.002584
       }
     ],
-    "HIMALAYAN": [
+    "AMER SH": [
       {
         "year": 2023,
-        "count": 55,
-        "share": 0.003137,
+        "count": 79,
+        "share": 0.004506,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 64,
-        "share": 0.00357,
-        "yoy_change": 0.000433
+        "count": 133,
+        "share": 0.00742,
+        "yoy_change": 0.002914
       },
       {
         "year": 2025,
-        "count": 86,
-        "share": 0.004201,
-        "yoy_change": 0.000631
+        "count": 219,
+        "share": 0.010698,
+        "yoy_change": 0.003278
       },
       {
         "year": 2026,
-        "count": 83,
-        "share": 0.003891,
-        "yoy_change": -0.00031
+        "count": 181,
+        "share": 0.008486,
+        "yoy_change": -0.002212
+      }
+    ],
+    "OCICAT": [
+      {
+        "year": 2023,
+        "count": 8,
+        "share": 0.000456,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "share": 0.000223,
+        "yoy_change": -0.000233
+      },
+      {
+        "year": 2025,
+        "count": 3,
+        "share": 0.000147,
+        "yoy_change": -7.6e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 4.7e-05,
+        "yoy_change": -0.0001
+      }
+    ],
+    "SIAMESE": [
+      {
+        "year": 2023,
+        "count": 294,
+        "share": 0.016767,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 285,
+        "share": 0.0159,
+        "yoy_change": -0.000867
+      },
+      {
+        "year": 2025,
+        "count": 330,
+        "share": 0.01612,
+        "yoy_change": 0.00022
+      },
+      {
+        "year": 2026,
+        "count": 392,
+        "share": 0.018379,
+        "yoy_change": 0.002259
+      }
+    ],
+    "MAINE COON": [
+      {
+        "year": 2023,
+        "count": 157,
+        "share": 0.008954,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 166,
+        "share": 0.009261,
+        "yoy_change": 0.000307
+      },
+      {
+        "year": 2025,
+        "count": 211,
+        "share": 0.010307,
+        "yoy_change": 0.001046
+      },
+      {
+        "year": 2026,
+        "count": 225,
+        "share": 0.010549,
+        "yoy_change": 0.000242
+      }
+    ],
+    "BRITISH SH": [
+      {
+        "year": 2023,
+        "count": 127,
+        "share": 0.007243,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 144,
+        "share": 0.008033,
+        "yoy_change": 0.00079
+      },
+      {
+        "year": 2025,
+        "count": 213,
+        "share": 0.010404,
+        "yoy_change": 0.002371
+      },
+      {
+        "year": 2026,
+        "count": 179,
+        "share": 0.008392,
+        "yoy_change": -0.002012
+      }
+    ],
+    "RAGDOLL": [
+      {
+        "year": 2023,
+        "count": 175,
+        "share": 0.009981,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 199,
+        "share": 0.011102,
+        "yoy_change": 0.001121
+      },
+      {
+        "year": 2025,
+        "count": 239,
+        "share": 0.011674,
+        "yoy_change": 0.000572
+      },
+      {
+        "year": 2026,
+        "count": 216,
+        "share": 0.010127,
+        "yoy_change": -0.001547
       }
     ],
     "PERSIAN": [
@@ -7638,56 +7742,30 @@
         "yoy_change": 0.047429
       }
     ],
-    "RAGDOLL": [
+    "HIMALAYAN": [
       {
         "year": 2023,
-        "count": 175,
-        "share": 0.009981,
+        "count": 55,
+        "share": 0.003137,
         "yoy_change": null
       },
       {
         "year": 2024,
-        "count": 199,
-        "share": 0.011102,
-        "yoy_change": 0.001121
+        "count": 64,
+        "share": 0.00357,
+        "yoy_change": 0.000433
       },
       {
         "year": 2025,
-        "count": 239,
-        "share": 0.011674,
-        "yoy_change": 0.000572
+        "count": 86,
+        "share": 0.004201,
+        "yoy_change": 0.000631
       },
       {
         "year": 2026,
-        "count": 216,
-        "share": 0.010127,
-        "yoy_change": -0.001547
-      }
-    ],
-    "SIAMESE": [
-      {
-        "year": 2023,
-        "count": 294,
-        "share": 0.016767,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 285,
-        "share": 0.0159,
-        "yoy_change": -0.000867
-      },
-      {
-        "year": 2025,
-        "count": 330,
-        "share": 0.01612,
-        "yoy_change": 0.00022
-      },
-      {
-        "year": 2026,
-        "count": 392,
-        "share": 0.018379,
-        "yoy_change": 0.002259
+        "count": 83,
+        "share": 0.003891,
+        "yoy_change": -0.00031
       }
     ],
     "MANX": [
@@ -7742,84 +7820,6 @@
         "yoy_change": -0.001357
       }
     ],
-    "MAINE COON": [
-      {
-        "year": 2023,
-        "count": 157,
-        "share": 0.008954,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 166,
-        "share": 0.009261,
-        "yoy_change": 0.000307
-      },
-      {
-        "year": 2025,
-        "count": 211,
-        "share": 0.010307,
-        "yoy_change": 0.001046
-      },
-      {
-        "year": 2026,
-        "count": 225,
-        "share": 0.010549,
-        "yoy_change": 0.000242
-      }
-    ],
-    "BRITISH SH": [
-      {
-        "year": 2023,
-        "count": 127,
-        "share": 0.007243,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 144,
-        "share": 0.008033,
-        "yoy_change": 0.00079
-      },
-      {
-        "year": 2025,
-        "count": 213,
-        "share": 0.010404,
-        "yoy_change": 0.002371
-      },
-      {
-        "year": 2026,
-        "count": 179,
-        "share": 0.008392,
-        "yoy_change": -0.002012
-      }
-    ],
-    "OCICAT": [
-      {
-        "year": 2023,
-        "count": 8,
-        "share": 0.000456,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 4,
-        "share": 0.000223,
-        "yoy_change": -0.000233
-      },
-      {
-        "year": 2025,
-        "count": 3,
-        "share": 0.000147,
-        "yoy_change": -7.6e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 4.7e-05,
-        "yoy_change": -0.0001
-      }
-    ],
     "SPHYNX": [
       {
         "year": 2023,
@@ -7846,32 +7846,6 @@
         "yoy_change": -0.00025
       }
     ],
-    "TURKISH ANGORA": [
-      {
-        "year": 2023,
-        "count": 12,
-        "share": 0.000684,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 13,
-        "share": 0.000725,
-        "yoy_change": 4.1e-05
-      },
-      {
-        "year": 2025,
-        "count": 20,
-        "share": 0.000977,
-        "yoy_change": 0.000252
-      },
-      {
-        "year": 2026,
-        "count": 15,
-        "share": 0.000703,
-        "yoy_change": -0.000274
-      }
-    ],
     "DEVON REX": [
       {
         "year": 2023,
@@ -7896,6 +7870,32 @@
         "count": 31,
         "share": 0.001453,
         "yoy_change": -0.000647
+      }
+    ],
+    "TURKISH ANGORA": [
+      {
+        "year": 2023,
+        "count": 12,
+        "share": 0.000684,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 13,
+        "share": 0.000725,
+        "yoy_change": 4.1e-05
+      },
+      {
+        "year": 2025,
+        "count": 20,
+        "share": 0.000977,
+        "yoy_change": 0.000252
+      },
+      {
+        "year": 2026,
+        "count": 15,
+        "share": 0.000703,
+        "yoy_change": -0.000274
       }
     ],
     "BENGAL": [
@@ -7976,6 +7976,32 @@
         "yoy_change": 7.2e-05
       }
     ],
+    "NORWGN FOREST": [
+      {
+        "year": 2023,
+        "count": 19,
+        "share": 0.001084,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 19,
+        "share": 0.00106,
+        "yoy_change": -2.4e-05
+      },
+      {
+        "year": 2025,
+        "count": 23,
+        "share": 0.001123,
+        "yoy_change": 6.3e-05
+      },
+      {
+        "year": 2026,
+        "count": 18,
+        "share": 0.000844,
+        "yoy_change": -0.000279
+      }
+    ],
     "BIRMAN": [
       {
         "year": 2023,
@@ -8028,32 +8054,6 @@
         "yoy_change": -0.000213
       }
     ],
-    "NORWGN FOREST": [
-      {
-        "year": 2023,
-        "count": 19,
-        "share": 0.001084,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 19,
-        "share": 0.00106,
-        "yoy_change": -2.4e-05
-      },
-      {
-        "year": 2025,
-        "count": 23,
-        "share": 0.001123,
-        "yoy_change": 6.3e-05
-      },
-      {
-        "year": 2026,
-        "count": 18,
-        "share": 0.000844,
-        "yoy_change": -0.000279
-      }
-    ],
     "HAVANA BROWN": [
       {
         "year": 2023,
@@ -8080,32 +8080,6 @@
         "yoy_change": -0.0001
       }
     ],
-    "BOMBAY": [
-      {
-        "year": 2023,
-        "count": 37,
-        "share": 0.00211,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 43,
-        "share": 0.002399,
-        "yoy_change": 0.000289
-      },
-      {
-        "year": 2025,
-        "count": 70,
-        "share": 0.003419,
-        "yoy_change": 0.00102
-      },
-      {
-        "year": 2026,
-        "count": 46,
-        "share": 0.002157,
-        "yoy_change": -0.001262
-      }
-    ],
     "ORIENTAL SH": [
       {
         "year": 2023,
@@ -8130,6 +8104,32 @@
         "count": 12,
         "share": 0.000563,
         "yoy_change": 7.5e-05
+      }
+    ],
+    "BOMBAY": [
+      {
+        "year": 2023,
+        "count": 37,
+        "share": 0.00211,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 43,
+        "share": 0.002399,
+        "yoy_change": 0.000289
+      },
+      {
+        "year": 2025,
+        "count": 70,
+        "share": 0.003419,
+        "yoy_change": 0.00102
+      },
+      {
+        "year": 2026,
+        "count": 46,
+        "share": 0.002157,
+        "yoy_change": -0.001262
       }
     ],
     "EUROPEAN SH": [
@@ -8210,32 +8210,6 @@
         "yoy_change": -7.2e-05
       }
     ],
-    "EXOTIC SH": [
-      {
-        "year": 2023,
-        "count": 15,
-        "share": 0.000855,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 21,
-        "share": 0.001172,
-        "yoy_change": 0.000317
-      },
-      {
-        "year": 2025,
-        "count": 19,
-        "share": 0.000928,
-        "yoy_change": -0.000244
-      },
-      {
-        "year": 2026,
-        "count": 15,
-        "share": 0.000703,
-        "yoy_change": -0.000225
-      }
-    ],
     "AMER CURL LH": [
       {
         "year": 2023,
@@ -8286,6 +8260,32 @@
         "count": 10,
         "share": 0.000469,
         "yoy_change": -1.9e-05
+      }
+    ],
+    "EXOTIC SH": [
+      {
+        "year": 2023,
+        "count": 15,
+        "share": 0.000855,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 21,
+        "share": 0.001172,
+        "yoy_change": 0.000317
+      },
+      {
+        "year": 2025,
+        "count": 19,
+        "share": 0.000928,
+        "yoy_change": -0.000244
+      },
+      {
+        "year": 2026,
+        "count": 15,
+        "share": 0.000703,
+        "yoy_change": -0.000225
       }
     ],
     "SCOTTISH FOLD": [
@@ -8400,32 +8400,6 @@
         "yoy_change": -5.6e-05
       }
     ],
-    "TOYBOB": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 5.7e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 5.6e-05,
-        "yoy_change": -1e-06
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 4.9e-05,
-        "yoy_change": -7e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 4.7e-05,
-        "yoy_change": -2e-06
-      }
-    ],
     "TIFFANY": [
       {
         "year": 2023,
@@ -8472,6 +8446,32 @@
         "yoy_change": 4.2e-05
       }
     ],
+    "TOYBOB": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 5.7e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 5.6e-05,
+        "yoy_change": -1e-06
+      },
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 4.9e-05,
+        "yoy_change": -7e-06
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 4.7e-05,
+        "yoy_change": -2e-06
+      }
+    ],
     "SOMALI": [
       {
         "year": 2023,
@@ -8490,32 +8490,6 @@
         "count": 1,
         "share": 4.7e-05,
         "yoy_change": -9e-06
-      }
-    ],
-    "KORAT": [
-      {
-        "year": 2023,
-        "count": 2,
-        "share": 0.000114,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 4,
-        "share": 0.000223,
-        "yoy_change": 0.000109
-      },
-      {
-        "year": 2025,
-        "count": 4,
-        "share": 0.000195,
-        "yoy_change": -2.8e-05
-      },
-      {
-        "year": 2026,
-        "count": 3,
-        "share": 0.000141,
-        "yoy_change": -5.4e-05
       }
     ],
     "AMER CURL SH": [
@@ -8544,40 +8518,50 @@
         "yoy_change": -0.00011
       }
     ],
-    "COLORPOINT": [
+    "KORAT": [
       {
         "year": 2023,
-        "count": 1,
-        "share": 5.7e-05,
+        "count": 2,
+        "share": 0.000114,
         "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 4,
+        "share": 0.000223,
+        "yoy_change": 0.000109
+      },
+      {
+        "year": 2025,
+        "count": 4,
+        "share": 0.000195,
+        "yoy_change": -2.8e-05
+      },
+      {
+        "year": 2026,
+        "count": 3,
+        "share": 0.000141,
+        "yoy_change": -5.4e-05
       }
     ],
-    "MALAYAN": [
+    "SCOTTISH": [
       {
         "year": 2024,
         "count": 1,
         "share": 5.6e-05,
         "yoy_change": null
-      }
-    ],
-    "MIX": [
-      {
-        "year": 2024,
-        "count": 2,
-        "share": 0.000112,
-        "yoy_change": null
       },
       {
         "year": 2025,
-        "count": 2,
-        "share": 9.8e-05,
-        "yoy_change": -1.4e-05
+        "count": 1,
+        "share": 4.9e-05,
+        "yoy_change": -7e-06
       },
       {
         "year": 2026,
         "count": 1,
         "share": 4.7e-05,
-        "yoy_change": -5.1e-05
+        "yoy_change": -2e-06
       }
     ],
     "JAPAN BOBTAIL": [
@@ -8598,32 +8582,6 @@
         "count": 1,
         "share": 4.7e-05,
         "yoy_change": -2e-06
-      }
-    ],
-    "MIXED": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 5.7e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 5.6e-05,
-        "yoy_change": -1e-06
-      },
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 9.8e-05,
-        "yoy_change": 4.2e-05
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 4.7e-05,
-        "yoy_change": -5.1e-05
       }
     ],
     "AMER WIREHAIR": [
@@ -8652,44 +8610,40 @@
         "yoy_change": -0.000248
       }
     ],
-    "SIBERIAN FOREST": [
-      {
-        "year": 2023,
-        "count": 1,
-        "share": 5.7e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 4.9e-05,
-        "yoy_change": -8e-06
-      },
-      {
-        "year": 2026,
-        "count": 1,
-        "share": 4.7e-05,
-        "yoy_change": -2e-06
-      }
-    ],
-    "SCOTTISH": [
+    "REX": [
       {
         "year": 2024,
         "count": 1,
         "share": 5.6e-05,
         "yoy_change": null
+      }
+    ],
+    "MIX": [
+      {
+        "year": 2024,
+        "count": 2,
+        "share": 0.000112,
+        "yoy_change": null
       },
       {
         "year": 2025,
-        "count": 1,
-        "share": 4.9e-05,
-        "yoy_change": -7e-06
+        "count": 2,
+        "share": 9.8e-05,
+        "yoy_change": -1.4e-05
       },
       {
         "year": 2026,
         "count": 1,
         "share": 4.7e-05,
-        "yoy_change": -2e-06
+        "yoy_change": -5.1e-05
+      }
+    ],
+    "MALAYAN": [
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 5.6e-05,
+        "yoy_change": null
       }
     ],
     "UNKNOWN": [
@@ -8710,6 +8664,90 @@
         "count": 14,
         "share": 0.000656,
         "yoy_change": 7e-05
+      }
+    ],
+    "PERSIAN MIX": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 4.9e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 4.7e-05,
+        "yoy_change": -2e-06
+      }
+    ],
+    "DONSKOY": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 4.9e-05,
+        "yoy_change": null
+      }
+    ],
+    "MIXED": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 5.7e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2024,
+        "count": 1,
+        "share": 5.6e-05,
+        "yoy_change": -1e-06
+      },
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 9.8e-05,
+        "yoy_change": 4.2e-05
+      },
+      {
+        "year": 2026,
+        "count": 1,
+        "share": 4.7e-05,
+        "yoy_change": -5.1e-05
+      }
+    ],
+    "COLORPOINT": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 5.7e-05,
+        "yoy_change": null
+      }
+    ],
+    "TONKINESE": [
+      {
+        "year": 2025,
+        "count": 1,
+        "share": 4.9e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 9.4e-05,
+        "yoy_change": 4.5e-05
+      }
+    ],
+    "RAGDOLL MIX": [
+      {
+        "year": 2025,
+        "count": 2,
+        "share": 9.8e-05,
+        "yoy_change": null
+      },
+      {
+        "year": 2026,
+        "count": 2,
+        "share": 9.4e-05,
+        "yoy_change": -4e-06
       }
     ],
     "OCICAT X": [
@@ -8768,48 +8806,12 @@
         "yoy_change": -5.1e-05
       }
     ],
-    "RAGDOLL MIX": [
-      {
-        "year": 2025,
-        "count": 2,
-        "share": 9.8e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 9.4e-05,
-        "yoy_change": -4e-06
-      }
-    ],
     "RUSSIAN BLUE MI": [
       {
         "year": 2026,
         "count": 1,
         "share": 4.7e-05,
         "yoy_change": null
-      }
-    ],
-    "REX": [
-      {
-        "year": 2024,
-        "count": 1,
-        "share": 5.6e-05,
-        "yoy_change": null
-      }
-    ],
-    "TONKINESE": [
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 4.9e-05,
-        "yoy_change": null
-      },
-      {
-        "year": 2026,
-        "count": 2,
-        "share": 9.4e-05,
-        "yoy_change": 4.5e-05
       }
     ],
     "SIBERIAN HUSKY": [
@@ -8828,26 +8830,24 @@
         "yoy_change": null
       }
     ],
-    "PERSIAN MIX": [
+    "SIBERIAN FOREST": [
+      {
+        "year": 2023,
+        "count": 1,
+        "share": 5.7e-05,
+        "yoy_change": null
+      },
       {
         "year": 2025,
         "count": 1,
         "share": 4.9e-05,
-        "yoy_change": null
+        "yoy_change": -8e-06
       },
       {
         "year": 2026,
         "count": 1,
         "share": 4.7e-05,
         "yoy_change": -2e-06
-      }
-    ],
-    "DONSKOY": [
-      {
-        "year": 2025,
-        "count": 1,
-        "share": 4.9e-05,
-        "yoy_change": null
       }
     ]
   }
