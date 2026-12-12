@@ -1,17 +1,17 @@
 {
-  "total_licenses": 260771,
+  "total_licenses": 260955,
   "species_split": {
-    "DOG": 183240,
-    "CAT": 77531
+    "DOG": 183372,
+    "CAT": 77583
   },
   "top_breed": {
     "DOG": {
       "breed": "LABRADOR RETR",
-      "count": 17712
+      "count": 17727
     },
     "CAT": {
       "breed": "DOMESTIC SH",
-      "count": 56916
+      "count": 56955
     }
   },
   "top_name": {
